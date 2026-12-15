@@ -1,128 +1,124 @@
 {
-  "date": "14. prosince 2026",
-  "summary": "Trhy po druhém týdnu ztrát (S&P 500 −3,2 %, Nasdaq −2,5 %, VIX ~23,6) otevírají mírně nahoru. Fed minulý týden zvedl sazby na 4,00–4,25 % a avizuje další zvýšení, ropa na naději na konec války s Íránem padla pod 80 USD (WTI), dnes večer vychází Oracle a zítra se Trump setkává s Xi kvůli prodloužení obchodního příměří. Jde o KRÁTKODOBÉ RIZIKOVÉ tipy pro „satelitní“ peníze: drž stop-lossy a velikost pozice, časté přetrádování škodí. Fair value = konsensus analytiků, jde o orientační vodítko, ne investiční radu. Ceny jsou intradenní z 14. 12. dopoledne, u SCCO se mi podařilo najít jen jeden zdroj ceny.",
+  "date": "15. prosince 2026",
+  "summary": "Trhy jsou pod tlakem: 14. 12. zavřely S&P 500 −1,15 %, Nasdaq −1,18 % a VIX vyskočil na 24,6. Důvody jsou obavy z udržitelnosti AI investic, zpřísňování Fedu s dolarem na 21měsíčním maximu a napětí v Zálivu (útoky na tankery). Dnešní tipy se proto opírají o energie a LNG, defenzivní kvalitu (Walmart, AbbVie, Lockheed) a těžící ze sazeb (Schwab). Jde o KRÁTKODOBÉ RIZIKOVÉ tipy pro „satelitní“ peníze: drž stop-lossy a velikost pozice a nepřetrádovávej. Fair value = konsensus analytiků, je to orientační vodítko, ne investiční rada. Ceny jsou z uzavření 14. 12. (StockAnalysis a Finviz se shodují v rámci 1 %). Předtržní pohyb jsem neověřoval.",
   "sources": [
     "StockAnalysis.com",
-    "Finviz",
-    "Swingfolio (EODHD/Yahoo data)",
-    "Vanderbilt Report",
-    "TipRanks",
-    "Reuters (přes Business Recorder)",
-    "FNArena",
-    "Saxo",
-    "Tickmill"
+    "Finviz.com",
+    "Reuters (Trading Day)",
+    "AP / Bloomberg přehledy trhu z 14.–15. 12. 2026",
+    "HDFC Sky Global Markets Today",
+    "Rio Times Global Economy Briefing"
   ],
   "firms": [
     {
-      "name": "Oracle",
-      "ticker": "ORCL",
-      "region": "usa",
-      "sector": "tech",
-      "recommendation": "Koupit",
-      "price": {
-        "current": "$102.96",
-        "fair_value": "$222.45",
-        "discount": "+116% upside",
-        "signal": "Binární vývoj: výsledky dnes po zavření",
-        "signal_reason": "Akcie je −47 % letos u 52t minima a konsensus je Strong Buy, ale trh se bojí dluhu ($135B) a závislosti na OpenAI.",
-        "buy_zone": {
-          "low": "$95",
-          "high": "$103"
-        }
-      },
-      "moat": {
-        "score": "7",
-        "verdict": "Silný podnikový software a cloud",
-        "summary": "Backlog $664B a zavedená databázová základna, ale slabý cash flow kvůli investicím."
-      },
-      "intrinsic": {
-        "annual_return": "+25%",
-        "verdict": "orientační odhad",
-        "summary": "Při potvrzení růstu cloudu je prostor pro odskok, při zklamání nebo varování před dluhem hrozí nové minimum.",
-        "risk": "5"
-      },
-      "metrics": {
-        "Aktuální cena": "$102.96",
-        "Fair value (cíl analytiků)": "$222.45",
-        "P/E": "16.1",
-        "Beta": "1.86",
-        "52t max/min": "$250.25 / $92.27"
-      },
-      "indicators": {
-        "P/E": {
-          "value": "16.1",
-          "note": "Levné (fwd P/E 9.3)"
-        },
-        "Beta": {
-          "value": "1.86",
-          "note": "Volatilní"
-        },
-        "Div. yield": {
-          "value": "n/a",
-          "note": "Dividenda"
-        },
-        "Net Margin": {
-          "value": "n/a",
-          "note": "Nenalezeno"
-        }
-      },
-      "analysis": "Oracle je dodavatel databází, podnikového softwaru a cloudové infrastruktury pro AI. V hledáčku je kvůli výsledkům fiskálního Q2 dnes po zavření (očekává se tržba ~$21,3B, EPS ~$1,89) a kvůli debatě o dluhem financovaném AI boomu. Ceny z Finvizu a StockAnalysis se lišily pod 0,2 %.",
-      "trade": {
-        "action": "Koupit",
-        "horizon": "1–3 týdny",
-        "entry": "$100–103 (zvaž půlku pozice před výsledky, zbytek po reakci)",
-        "stop_loss": "$91",
-        "target": "$120",
-        "position_size": "max 2 % satelitu (výsledková sázka)",
-        "risk_level": "5",
-        "catalyst": "Teze AI/dluh: výsledky dnes večer ukážou, zda backlog a cloud ospravedlní AI kapitálové výdaje. Pokles minulý týden byl vyvolán obavami o AI dluh.",
-        "action_note": "Dnes otevři maximálně poloviční pozici, zbytek přidej až po reakci na výsledky; stop pod 52t minimem."
-      },
-      "pros": [
-        "Konsensus Strong Buy, cíl +116 %",
-        "Forward P/E ~9 a cloud roste o 30 %+",
-        "Silně přeprodané, blízko 52t minima"
-      ],
-      "cons": [
-        "Dluh ~$135B a záporný free cash flow",
-        "Zhruba polovina backlogu je od OpenAI",
-        "Gap risk po výsledcích může překonat stop"
-      ]
-    },
-    {
-      "name": "Baker Hughes",
-      "ticker": "BKR",
+      "name": "Chevron",
+      "ticker": "CVX",
       "region": "usa",
       "sector": "energy",
       "recommendation": "Koupit",
       "price": {
-        "current": "$45.08",
-        "fair_value": "$68.60",
-        "discount": "+52% upside",
-        "signal": "Zpráva o prodeji divize + blízko 52t minima",
-        "signal_reason": "Prodej tlakové divize Expro za $3,5B (47% podíl v nové firmě) odemyká hodnotu, ale ropa tlačí sektor dolů.",
+        "current": "$196.88",
+        "fair_value": "$243.08",
+        "discount": "+23.5% upside",
+        "signal": "Silná podhodnocenost vůči konsensu",
+        "signal_reason": "Cena je o ~17 % pod 52t maximem, konsensus Buy a Gulf riziko dodává energiím prémii.",
         "buy_zone": {
-          "low": "$44.3",
-          "high": "$46"
+          "low": "$193",
+          "high": "$199"
+        }
+      },
+      "moat": {
+        "score": "8",
+        "verdict": "Široký",
+        "summary": "Integrovaný gigant s nízkými náklady, silnou rozvahou a stabilní dividendou."
+      },
+      "intrinsic": {
+        "annual_return": "+20%",
+        "verdict": "orientační odhad",
+        "summary": "Návrat k části konsensu plus dividenda 3,6 %.",
+        "risk": "3"
+      },
+      "metrics": {
+        "Aktuální cena": "$196.88",
+        "Fair value (cíl analytiků)": "$243.08",
+        "P/E": "14.4",
+        "Beta": "0.49",
+        "52t max/min": "$236.48 / $146.49"
+      },
+      "indicators": {
+        "P/E": {
+          "value": "14.4",
+          "note": "Férové"
+        },
+        "Beta": {
+          "value": "0.49",
+          "note": "Defenzivní"
+        },
+        "Div. yield": {
+          "value": "3.62%",
+          "note": "Dividenda"
+        },
+        "Net Margin": {
+          "value": "~11.9%",
+          "note": "Vlastní výpočet z TTM"
+        }
+      },
+      "analysis": "Chevron je integrovaný ropný a plynový producent. V hledáčku je kvůli napětí v Zálivu, které může ropu znovu zvednout po propadu na čtyřměsíční minima. Navíc je defenzivní v rizikovém prostředí.",
+      "trade": {
+        "action": "Koupit",
+        "horizon": "2–6 týdnů",
+        "entry": "$193–199",
+        "stop_loss": "$184",
+        "target": "$225",
+        "position_size": "max 3 % satelitu",
+        "risk_level": "3",
+        "catalyst": "Teze 2: útoky Íránu na tankery a zastavené exporty ze Zálivu → riziková prémie v ropě → vydělají velcí producenti mimo Záliv.",
+        "action_note": "Vstupuj po částech v pásmu a hlídej stop $184; pozor, že ropa je volatilní a při nové vlně poklesu cen teze oslábne."
+      },
+      "pros": [
+        "Konsensus Buy, cíl +23 %",
+        "Nízká beta 0.49",
+        "Dividenda 3.6 %"
+      ],
+      "cons": [
+        "Ropa u čtyřměsíčních minim, nadbytek nabídky",
+        "Uklidnění v Zálivu by prémii smazalo"
+      ]
+    },
+    {
+      "name": "Charles Schwab",
+      "ticker": "SCHW",
+      "region": "usa",
+      "sector": "finance",
+      "recommendation": "Koupit",
+      "price": {
+        "current": "$91.04",
+        "fair_value": "$115.14",
+        "discount": "+26.5% upside",
+        "signal": "Levné vůči konsensu",
+        "signal_reason": "Forward P/E 11.6, Raymond James povýšil na Strong Buy s cílem $135 (Finviz).",
+        "buy_zone": {
+          "low": "$89",
+          "high": "$92"
         }
       },
       "moat": {
         "score": "7",
-        "verdict": "Silné postavení v energetických službách",
-        "summary": "Globální dodavatel zařízení a LNG technologií s dlouhými kontrakty."
+        "verdict": "Solidní",
+        "summary": "Obří platforma s velkou základnou aktiv a nízkými náklady."
       },
       "intrinsic": {
-        "annual_return": "+18%",
+        "annual_return": "+20%",
         "verdict": "orientační odhad",
-        "summary": "Konsensus je velmi nad cenou, ale sektor je pod tlakem klesající ropy.",
+        "summary": "Konvergence k nižšímu z cílů (Finviz $115, StockAnalysis $116).",
         "risk": "4"
       },
       "metrics": {
-        "Aktuální cena": "$45.08",
-        "Fair value (cíl analytiků)": "$68.60",
+        "Aktuální cena": "$91.04",
+        "Fair value (cíl analytiků)": "$115.14",
         "P/E": "15.5",
-        "Beta": "1.10",
-        "52t max/min": "$70.41 / $44.26"
+        "Beta": "0.72",
+        "52t max/min": "$114.53 / $83.96"
       },
       "indicators": {
         "P/E": {
@@ -130,363 +126,363 @@
           "note": "Férové"
         },
         "Beta": {
-          "value": "1.10",
-          "note": "Volatilní"
+          "value": "0.72",
+          "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "2.06%",
+          "value": "1.41%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "10.1%",
-          "note": "Solidní"
+          "value": "~37.9%",
+          "note": "Vlastní výpočet z TTM"
         }
       },
-      "analysis": "Baker Hughes dodává zařízení a služby pro těžbu ropy a plynu a LNG. V hledáčku je kvůli prodeji divize Expro (uzavření 2H 2027) a ceně u 52t minima. StockAnalysis ($45.04) a Finviz ($45.08) se shodují.",
+      "analysis": "Schwab je největší americký broker a správce aktiv. Vyšší sazby a hawkish Fed podporují čistý úrokový výnos. Akcie je ale ~20 % pod maximem, takže jde o rebound sázku.",
       "trade": {
         "action": "Koupit",
-        "horizon": "2–4 týdny",
-        "entry": "$44.5–46",
-        "stop_loss": "$43.3",
-        "target": "$50",
-        "position_size": "max 3 % satelitu",
+        "horizon": "2–6 týdnů",
+        "entry": "$89–92",
+        "stop_loss": "$83",
+        "target": "$102",
+        "position_size": "max 2–3 % satelitu",
         "risk_level": "4",
-        "catalyst": "Teze ropa/Írán: pád ropy tlačí energetiku, ale BKR je u dna a má firemní katalyzátor (prodej divize) a LNG expozici méně závislou na spotové ceně.",
-        "action_note": "Vstup v pásmu poblíž minima, stop těsně pod 52t minimem $44.26."
+        "catalyst": "Teze 3: zpřísňování Fedu a silný dolar → vyšší sazby → vyšší úrokové marže brokerů; riziko je pokles trhu a odliv aktivit.",
+        "action_note": "Kup v pásmu; stop $83 je pod 52t minimem $83.96."
       },
       "pros": [
-        "Konsensus Strong Buy, cíl +52 %",
-        "Prodej divize za $3,5B",
-        "Dividenda ~2 %, u 52t minima"
+        "Cíl +26 %",
+        "Forward P/E 11.6",
+        "Upgrade Raymond James"
       ],
       "cons": [
-        "Ropa na minimech od srpna a očekávaný přebytek 2027",
-        "Prolomení 52t minima by teze zrušilo"
+        "Citlivý na pokles akciového trhu",
+        "Konkurence a tlak na sazby z cash sweepů"
       ]
     },
     {
-      "name": "Bristol-Myers Squibb",
-      "ticker": "BMY",
+      "name": "AbbVie",
+      "ticker": "ABBV",
       "region": "usa",
       "sector": "healthcare",
       "recommendation": "Koupit",
       "price": {
-        "current": "$55.09",
-        "fair_value": "$65.38",
-        "discount": "+19% upside",
-        "signal": "Přeprodáno po neúspěchu studie (RSI 31)",
-        "signal_reason": "Studie milvexianu LIBREXIA Stroke nesplnila primární cíl, akcie padá ~8–10 %, ale P/E je 12 a dividenda 4,6 %.",
+        "current": "$286.58",
+        "fair_value": "$320.07",
+        "discount": "+11.7% upside",
+        "signal": "Defenzivní růst",
+        "signal_reason": "Beta 0.2, Buy konsensus, forward P/E ~18.",
         "buy_zone": {
-          "low": "$52.5",
-          "high": "$56"
+          "low": "$282",
+          "high": "$289"
         }
       },
       "moat": {
-        "score": "7",
-        "verdict": "Široká farmaceutická pipeline",
-        "summary": "Diverzifikované portfolio, ale slábnoucí staré léky."
+        "score": "8",
+        "verdict": "Široký",
+        "summary": "Patentované imunologické léky a rozsáhlé portfolio."
       },
       "intrinsic": {
         "annual_return": "+12%",
         "verdict": "orientační odhad",
-        "summary": "Dividenda a nízké ocenění podporují zotavení, nad ním visí výsledky studie AF v Q1 2027.",
-        "risk": "4"
+        "summary": "Cíl konsensu plus dividenda 2.5 %.",
+        "risk": "2"
       },
       "metrics": {
-        "Aktuální cena": "$55.09",
-        "Fair value (cíl analytiků)": "$65.38",
-        "P/E": "12.2",
-        "Beta": "0.15",
-        "52t max/min": "$68.64 / $52.01"
+        "Aktuální cena": "$286.58",
+        "Fair value (cíl analytiků)": "$320.07",
+        "P/E": "49.3 (fwd 18)",
+        "Beta": "0.20",
+        "52t max/min": "$302.98 / $190.75"
       },
       "indicators": {
         "P/E": {
-          "value": "12.2",
-          "note": "Levné"
+          "value": "49.3",
+          "note": "Drahé (trailing), férové forward"
         },
         "Beta": {
-          "value": "0.15",
+          "value": "0.20",
           "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "4.59%",
+          "value": "2.54%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "n/a",
-          "note": "Nenalezeno"
+          "value": "~15.6%",
+          "note": "Vlastní výpočet z TTM"
         }
       },
-      "analysis": "BMY je velká farmaceutická firma (onkologie, kardiovaskulární léky). V hledáčku je kvůli propadu po neúspěchu studie milvexianu s J&J. Konsensus je rozpolcený (Hold na StockAnalysis, Buy na Finvizu).",
+      "analysis": "AbbVie je farmaceutická firma (Skyrizi, Rinvoq, Botox). V hledáčku je jako defenzivní přístav při rotaci z AI tech. Dnes pád BMY na neúspěchu studie připomíná, že biotech má jednotlivá rizika.",
       "trade": {
         "action": "Koupit",
-        "horizon": "2–4 týdny",
-        "entry": "$53–56 (raději po stabilizaci)",
-        "stop_loss": "$51.5",
-        "target": "$60",
-        "position_size": "max 2 % satelitu",
-        "risk_level": "4",
-        "catalyst": "Teze AI/dluh a sazby tlačí trh k defenzivě: farma s nízkou betou a dividendou 4,6 % je přeprodaná kvůli jednorázové zprávě ze studie.",
-        "action_note": "Nechytej padající nůž: počkej na uzavření dne nad nízkým bodem, stop pod 52t minimem."
+        "horizon": "2–6 týdnů",
+        "entry": "$282–289",
+        "stop_loss": "$270",
+        "target": "$310",
+        "position_size": "max 3 % satelitu",
+        "risk_level": "2",
+        "catalyst": "Teze 1: AI/tech výprodej a vysoká volatilita (VIX 24.6) → rotace kapitálu do defenzivních sektorů.",
+        "action_note": "Kup na slabosti v pásmu; stop $270."
       },
       "pros": [
-        "P/E 12, fwd P/E 8,2",
-        "Dividenda 4,6 %",
-        "Beta 0,15 – defenzivní"
+        "Beta 0.2",
+        "Buy konsensus, cíl +12 %",
+        "Dividenda 2.5 %"
       ],
       "cons": [
-        "Neúspěch klíčové studie, riziko dalšího propadu",
-        "Konsensus Hold, Leerink snížil rating v říjnu"
+        "Trailing P/E 49 zkreslené odpisy",
+        "Riziko selhání studií a cenového tlaku v USA"
       ]
     },
     {
-      "name": "Boeing",
-      "ticker": "BA",
+      "name": "Walmart",
+      "ticker": "WMT",
       "region": "usa",
-      "sector": "industry",
+      "sector": "consumer",
       "recommendation": "Koupit",
       "price": {
-        "current": "$151.92",
-        "fair_value": "$228.33",
-        "discount": "+50% upside",
-        "signal": "Přeprodáno, pod 52t minimem",
-        "signal_reason": "Selhal test opravy motoru GE9X pro 777X a Boeing plánuje škrty 5 % pracovníků; RSI 30.",
+        "current": "$122.60",
+        "fair_value": "$136.80",
+        "discount": "+11.6% upside",
+        "signal": "Defenzivní kvalita za prémii",
+        "signal_reason": "Buy konsensus, ale P/E ~47 je vysoké.",
         "buy_zone": {
-          "low": "$146",
-          "high": "$153"
+          "low": "$120",
+          "high": "$124"
         }
       },
       "moat": {
-        "score": "7",
-        "verdict": "Duopol v letadlech",
-        "summary": "Obrovský backlog, ale chronické výrobní a certifikační problémy."
+        "score": "9",
+        "verdict": "Široký",
+        "summary": "Škála, logistika a cenová pozice jsou těžko kopírovatelné."
       },
       "intrinsic": {
-        "annual_return": "+15%",
+        "annual_return": "+12%",
         "verdict": "orientační odhad",
-        "summary": "Přeprodaný titul s vysokým cílem, ale zprávy zatím zhoršují.",
-        "risk": "5"
+        "summary": "Konsensus +11.6 % (StockAnalysis $136.80, Finviz $139).",
+        "risk": "2"
       },
       "metrics": {
-        "Aktuální cena": "$151.92",
-        "Fair value (cíl analytiků)": "$228.33",
-        "P/E": "16.7",
-        "Beta": "n/a",
-        "52t max/min": "$254.35 / $155.56"
+        "Aktuální cena": "$122.60",
+        "Fair value (cíl analytiků)": "$136.80",
+        "P/E": "46.8",
+        "Beta": "0.51",
+        "52t max/min": "$135.16 / $102.15"
       },
       "indicators": {
         "P/E": {
-          "value": "16.7",
-          "note": "Férové (fwd P/E 134)"
+          "value": "46.8",
+          "note": "Drahé"
         },
         "Beta": {
-          "value": "n/a",
-          "note": "Nenalezeno"
+          "value": "0.51",
+          "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "n/a",
+          "value": "0.81%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "n/a",
-          "note": "Nenalezeno"
+          "value": "~2.8%",
+          "note": "Vlastní výpočet z TTM"
         }
       },
-      "analysis": "Boeing vyrábí komerční letadla a obranné systémy. V hledáčku je po -5% propadu na selhání testu GE9X a možných právních vyšetřováních. StockAnalysis cíl $233, Finviz $228 – použit konzervativnější.",
+      "analysis": "Walmart je největší maloobchodník světa s rostoucí e-commerce a reklamou. Je ~9 % pod maximem a funguje jako úkryt při tech výprodeji.",
       "trade": {
         "action": "Koupit",
-        "horizon": "1–4 týdny",
-        "entry": "$148–153",
-        "stop_loss": "$143",
-        "target": "$170",
-        "position_size": "max 2 % satelitu",
-        "risk_level": "5",
-        "catalyst": "Teze ropa/mír: levnější palivo a obnova letecké poptávky podporují objednávky letadel; dnešní zpráva o motoru je ale negativní katalyzátor.",
-        "action_note": "Spekulativní odraz od přeprodání; jen malá pozice, stop pevně dodržet."
+        "horizon": "2–6 týdnů",
+        "entry": "$120–124",
+        "stop_loss": "$114",
+        "target": "$132",
+        "position_size": "max 3 % satelitu",
+        "risk_level": "2",
+        "catalyst": "Teze 1: AI výprodej a tvrdší Fed → rotace do defenzivního spotřebního zboží s nízkou betou.",
+        "action_note": "Kup v pásmu; vysoké ocenění znamená, že stop respektuj."
       },
       "pros": [
-        "Konsensus Strong Buy, cíl +50 %",
-        "RSI 30 – přeprodáno",
-        "Levnější palivo pomáhá leteckým zákazníkům"
+        "Silný moat",
+        "Konsensus Buy",
+        "Nízká beta"
       ],
       "cons": [
-        "Selhání testu motoru 777X, zpoždění",
-        "Škrty pracovníků a právní vyšetřování"
+        "P/E ~47 je drahé",
+        "Nízké marže"
       ]
     },
     {
-      "name": "Southern Copper",
-      "ticker": "SCCO",
+      "name": "Cheniere Energy",
+      "ticker": "LNG",
       "region": "usa",
-      "sector": "industry",
-      "recommendation": "Sledovat",
+      "sector": "energy",
+      "recommendation": "Držet",
       "price": {
-        "current": "$139.36",
-        "fair_value": "$167.69",
-        "discount": "+20% upside",
-        "signal": "Downgrade Wells Fargo, konsensus Sell",
-        "signal_reason": "Wells Fargo snížil na Underweight (cíl $146) kvůli slabšímu výhledu mědi; cena mědi −1,6 %.",
+        "current": "$314.00",
+        "fair_value": "$342.80",
+        "discount": "+9.2% upside",
+        "signal": "Momentum, ale blízko maxima",
+        "signal_reason": "Je jen 5 % pod 52t maximem, upside nedosahuje 10 %.",
         "buy_zone": {
-          "low": "$130",
-          "high": "$137"
+          "low": "$300",
+          "high": "$312"
         }
       },
       "moat": {
         "score": "8",
-        "verdict": "Nízkonákladový těžař mědi",
-        "summary": "Velké zásoby a vysoké marže."
+        "verdict": "Široký",
+        "summary": "Klíčové exportní LNG terminály s dlouhodobými kontrakty."
       },
       "intrinsic": {
-        "annual_return": "+5%",
+        "annual_return": "+9%",
         "verdict": "orientační odhad",
-        "summary": "Vysoká marže, ale analytici převážně negativní a komodita slábne.",
-        "risk": "4"
+        "summary": "Cíl konsensu, bez dalšího multiple rozšíření.",
+        "risk": "3"
       },
       "metrics": {
-        "Aktuální cena": "$139.36",
-        "Fair value (cíl analytiků)": "$167.69",
-        "P/E": "18.7",
-        "Beta": "1.20",
-        "52t max/min": "$218.46 / $130.30"
+        "Aktuální cena": "$314.00",
+        "Fair value (cíl analytiků)": "$342.80",
+        "P/E": "21.8",
+        "Beta": "0.03 (Finviz 0.06)",
+        "52t max/min": "$330.73 / $186.20"
       },
       "indicators": {
         "P/E": {
-          "value": "18.7",
+          "value": "21.8",
           "note": "Férové"
         },
         "Beta": {
-          "value": "1.20",
-          "note": "Volatilní"
+          "value": "0.03",
+          "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "3.05%",
+          "value": "0.80%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "37.2%",
-          "note": "Velmi vysoká"
+          "value": "~13.4%",
+          "note": "Vlastní výpočet z TTM"
         }
       },
-      "analysis": "SCCO těží měď v Peru a Mexiku. V hledáčku je kvůli dnešnímu downgradu a oslabení mědi. Cena jen z Finvizu (druhý zdroj n/a), proto jen sledovat.",
+      "analysis": "Cheniere je největší americký exportér LNG. Výpadek exportů ze Zálivu zvyšuje cenu americké alternativy. Akcie už roste, proto jen počkat na pullback.",
       "trade": {
         "action": "Držet",
-        "horizon": "1–3 týdny",
-        "entry": "Nekupovat; vstup až nad $145 nebo při testu $130",
-        "stop_loss": "$128",
-        "target": "$152",
-        "position_size": "0 % teď; při vstupu max 2 % satelitu",
-        "risk_level": "4",
-        "catalyst": "Teze obchodní příměří USA–Čína (jednání Trump–Xi zítra): pozitivní výsledek by podpořil měď, selhání ji dál tlačí.",
-        "action_note": "Jen sledovat; nekupovat před zítřejším setkáním Trump–Xi."
+        "horizon": "2–4 týdny",
+        "entry": "$300–312 (na pullbacku)",
+        "stop_loss": "$292",
+        "target": "$335",
+        "position_size": "max 2 % satelitu",
+        "risk_level": "3",
+        "catalyst": "Teze 2: zastavené exporty ze Zálivu → globální nedostatek plynu → vydělá americké LNG.",
+        "action_note": "Dnes nehoň cenu; vstup jen při poklesu do $300–312."
       },
       "pros": [
-        "Čistá marže 37 %",
-        "Dividenda ~3 %",
-        "Teoretický upside 20 %"
+        "Přínos z Gulf napětí",
+        "Beta téměř 0",
+        "Konsensus Buy"
       ],
       "cons": [
-        "Konsensus Sell (6 Sell z 10)",
-        "Měď klesá, downgrade Wells Fargo"
+        "Blízko maxima",
+        "Uklidnění v Zálivu teze zruší"
       ]
     },
     {
-      "name": "Nike",
-      "ticker": "NKE",
+      "name": "Lockheed Martin",
+      "ticker": "LMT",
       "region": "usa",
-      "sector": "consumer",
+      "sector": "industry",
       "recommendation": "Držet",
       "price": {
-        "current": "$35.01",
-        "fair_value": "$35.41",
-        "discount": "+1% upside",
-        "signal": "Čekat na výsledky 17. 12.",
-        "signal_reason": "Konsensus Hold (6 Sell), cíl jen těsně nad cenou, short interest 7,3 %.",
+        "current": "$610.31",
+        "fair_value": "$665.92",
+        "discount": "+9.1% upside",
+        "signal": "Obranná sázka, upside <10 %",
+        "signal_reason": "Buy konsensus, ale upside těsně pod prahem.",
         "buy_zone": {
-          "low": "$31.5",
-          "high": "$34"
+          "low": "$595",
+          "high": "$612"
         }
       },
       "moat": {
         "score": "8",
-        "verdict": "Silná značka",
-        "summary": "Globální značka, ale oslabená poptávka a sleva po propadu o 45 %."
+        "verdict": "Široký",
+        "summary": "Dlouhodobé vládní kontrakty (F-35) a vysoké bariéry vstupu."
       },
       "intrinsic": {
-        "annual_return": "+3%",
+        "annual_return": "+11%",
         "verdict": "orientační odhad",
-        "summary": "Bez výrazného upsidu před výsledky.",
-        "risk": "4"
+        "summary": "Cíl +9 % plus dividenda 2.4 %.",
+        "risk": "2"
       },
       "metrics": {
-        "Aktuální cena": "$35.01",
-        "Fair value (cíl analytiků)": "$35.41",
-        "P/E": "16.7",
-        "Beta": "1.04",
-        "52t max/min": "$69.14 / $31.97"
+        "Aktuální cena": "$610.31",
+        "Fair value (cíl analytiků)": "$665.92",
+        "P/E": "21.7",
+        "Beta": "0.10",
+        "52t max/min": "$692.00 / $462.25"
       },
       "indicators": {
         "P/E": {
-          "value": "16.7",
-          "note": "Férové (fwd P/E 27)"
+          "value": "21.7",
+          "note": "Férové"
         },
         "Beta": {
-          "value": "1.04",
-          "note": "Volatilní"
+          "value": "0.10",
+          "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "4.73%",
+          "value": "2.36%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "n/a",
-          "note": "Nenalezeno"
+          "value": "~8.2%",
+          "note": "Vlastní výpočet z TTM"
         }
       },
-      "analysis": "Nike prodává sportovní obuv a oblečení. V hledáčku jsou výsledky 17. 12. (EPS odhad $0,39) a Moody's downgrade dluhu. Konsensus je Hold.",
+      "analysis": "Lockheed je největší americký obranný dodavatel. Napětí v Zálivu podporuje poptávku po obraně a nízká beta pomáhá při volatilitě.",
       "trade": {
         "action": "Držet",
-        "horizon": "1–2 týdny",
-        "entry": "Nekupovat před výsledky; případně $32–34",
-        "stop_loss": "$31",
-        "target": "$38",
-        "position_size": "0 % teď; max 2 % satelitu po výsledcích",
-        "risk_level": "4",
-        "catalyst": "Teze Fed zvyšuje sazby a obchodní příměří USA–Čína: spotřebitel je pod tlakem, clo a poptávka rozhodnou o výhledu.",
-        "action_note": "Dnes nic nedělej, vyhodnoť reakci po výsledcích 17. 12."
+        "horizon": "2–6 týdnů",
+        "entry": "$595–612",
+        "stop_loss": "$570",
+        "target": "$650",
+        "position_size": "max 2 % satelitu",
+        "risk_level": "2",
+        "catalyst": "Teze 2: eskalace v Zálivu (Írán, tankery) → vyšší obranné výdaje → vydělají obranné firmy.",
+        "action_note": "Nakupuj jen malou pozici v pásmu; nejde o silný signál."
       },
       "pros": [
-        "Dividenda 4,7 %",
-        "Cena blízko 52t minima",
-        "Strategie „Full Stride Ahead“"
+        "Beta 0.10",
+        "Dividenda 2.4 %",
+        "Konsensus Buy"
       ],
       "cons": [
-        "Konsensus Hold, 6 Sell",
-        "Moody's downgrade, výsledky binární"
+        "Upside jen 9 %",
+        "Riziko zpoždění programu F-35"
       ]
     }
   ],
   "themes": [
     {
-      "event": "Oracle a obavy z AI dluhu: AI-selloff minulý týden, dnes výsledky Oracle",
-      "thesis": "Dluhem financované AI investice → tlak na AI infrastrukturu a cloud → pokud Oracle potvrdí backlog, odrazí se přeprodaný AI sektor; pokud ne, zasáhne to i dodavatele čipů.",
-      "tickers": "ORCL"
+      "event": "Výprodej AI/tech a obavy o udržitelnost AI investic (Nasdaq −1,2 %, VIX 24,6, Nvidia na minimech od května 2025)",
+      "thesis": "AI obavy → odliv z tech a vyšší volatilita → rotace do defenzivních sektorů s nízkou betou → vydělají farmacie a velký retail, prodělá AI hardware.",
+      "tickers": "ABBV, WMT"
     },
     {
-      "event": "Naděje na konec války s Íránem: ropa na minimech od srpna (WTI ~$77, Brent ~$85)",
-      "thesis": "Mír → nižší ropa → levnější palivo pro letadla a spotřebitele, tlak na těžaře a energetické služby → vyhrávají letecké firmy a Boeing, ztrácí ropné služby; BKR je u dna s firemním katalyzátorem.",
-      "tickers": "BKR, BA"
+      "event": "Napětí v Zálivu: Írán rozšiřuje útoky na tankery, exporty se zastavují (ropa po předchozím propadu opět roste)",
+      "thesis": "Výpadek dodávek → riziková prémie v ropě a plynu → vydělají velcí producenti mimo Záliv, americké LNG a obrana.",
+      "tickers": "CVX, LNG, LMT"
     },
     {
-      "event": "Fed zvedá sazby (4,00–4,25 %) a avizuje další; zítra Trump–Xi o obchodním příměří (vyprší 10. 1.)",
-      "thesis": "Vyšší sazby a nejistota ceny → tlak na spotřebitele a komodity → defenzivní farma s dividendou (BMY) se drží lépe, Nike a měď (SCCO) závisí na výsledku jednání s Čínou.",
-      "tickers": "BMY, NKE, SCCO"
+      "event": "Zpřísňování Fedu (zvýšení sazeb minulý týden), dolar na 21měsíčním maximu, dnes PPI a zítra maloobchod",
+      "thesis": "Vyšší sazby → vyšší úrokové marže brokerů a bank, ale tlak na růstové a AI tituly → vydělá Schwab, prodělají dlouhodobé růstové tituly.",
+      "tickers": "SCHW"
     }
   ],
   "follow_up": [
     {
       "ticker": "RHM",
       "action": "Drž",
-      "note": "Cena na vstupu, stop $900 je daleko; mírové naděje u obranných titulů jsou riziko, teze zatím platí.",
+      "note": "Cena na vstupu, stop $900 daleko, obranná teze se zvyšujícím se napětím platí.",
       "entry": 982.0,
       "current": 982.0,
       "pl_pct": 0.0,
@@ -495,579 +491,570 @@
     {
       "ticker": "AMZN",
       "action": "Drž",
-      "note": "+1,8 % nad vstupem, daleko od stopu i cíle, teze platí.",
+      "note": "Lehký zisk, stop $232 i cíl $290 jsou nedotčené.",
       "entry": 250.69,
-      "current": 255.12,
-      "pl_pct": 1.8,
+      "current": 253.28,
+      "pl_pct": 1.0,
       "stop": 232.0
     },
     {
       "ticker": "KMI",
       "action": "Drž",
-      "note": "Plynová infrastruktura je méně citlivá na spotovou ropu, cena mírně pod vstupem nad stopem $29.8.",
+      "note": "−3 %, stop $29.8 je ještě blízko; plynová teze podpořená napětím v Zálivu.",
       "entry": 32.0,
-      "current": 31.2,
-      "pl_pct": -2.5,
+      "current": 31.03,
+      "pl_pct": -3.0,
       "stop": 29.8
     },
     {
       "ticker": "FRO",
       "action": "Drž",
-      "note": "Pod vstupem, ale nad stopem $41; mír může snížit sazby tankerů, sleduj stop.",
+      "note": "−8,5 % a cena nad stopem $41 jen těsně; tankerová teze (útoky na tankery) platí, ale při uzavření pod $41 utnout.",
       "entry": 45.44,
-      "current": 43.32,
-      "pl_pct": -4.7,
+      "current": 41.56,
+      "pl_pct": -8.5,
       "stop": 41.0
     },
     {
       "ticker": "NOC",
-      "action": "Drž",
-      "note": "+3,1 % a teze obrany platí, ale mírové zprávy jsou riziko; stop $520 dodržet.",
+      "action": "Posuň stop na $553",
+      "note": "+3,9 % a obranná teze platí; zajisti vstup.",
       "entry": 553.0,
-      "current": 569.9,
-      "pl_pct": 3.1,
+      "current": 574.49,
+      "pl_pct": 3.9,
       "stop": 520.0
     },
     {
       "ticker": "UNH",
       "action": "Drž",
-      "note": "−2,4 %, stop $325 je daleko, teze nepoškozena.",
+      "note": "−2,9 %, stop $325 stále platný, defenzivní teze funguje.",
       "entry": 350.0,
-      "current": 341.66,
-      "pl_pct": -2.4,
+      "current": 339.82,
+      "pl_pct": -2.9,
       "stop": 325.0
     },
     {
       "ticker": "JPM",
       "action": "Drž",
-      "note": "Vyšší sazby podporují marže, cena 2 % nad stopem $292; sleduj stop.",
+      "note": "Cena $294 je těsně nad stopem $292; hawkish Fed bankám pomáhá, ale při průrazu stopu utnout.",
       "entry": 310.53,
-      "current": 299.08,
-      "pl_pct": -3.7,
+      "current": 294.09,
+      "pl_pct": -5.3,
       "stop": 292.0
     },
     {
       "ticker": "TSM",
       "action": "Drž",
-      "note": "−8,3 %, ale TSMC dnes v Asii +2 % a stop $318 stále drží; bez porušení stopu neprodávat.",
+      "note": "−11 % a stop $318 je blízko; AI výprodej tlačí, bez zotavení utnout na stopu.",
       "entry": 363.6,
-      "current": 333.25,
-      "pl_pct": -8.3,
+      "current": 323.2,
+      "pl_pct": -11.1,
       "stop": 318.0
     },
     {
       "ticker": "ASML",
       "action": "Drž",
-      "note": "−4,8 %, stop $1200 je daleko, polovodiče se dnes stabilizují.",
+      "note": "−8 %, stop $1200 je ještě daleko; slabá AI nálada je hlavní riziko.",
       "entry": 1384.0,
-      "current": 1317.53,
-      "pl_pct": -4.8,
+      "current": 1271.57,
+      "pl_pct": -8.1,
       "stop": 1200.0
     },
     {
       "ticker": "META",
       "action": "Vezmi zisk",
-      "note": "+14 % a cena $681 je těsně pod cílem $690, další upside je minimální.",
+      "note": "+10,3 % a cena je blízko cíle $690; realizuj aspoň polovinu a posuň stop na $620.",
       "entry": 597.6,
-      "current": 681.3,
-      "pl_pct": 14.0,
+      "current": 659.14,
+      "pl_pct": 10.3,
       "stop": 540.0
     },
     {
       "ticker": "DAL",
       "action": "Drž",
-      "note": "Nižší ropa je pro aerolinky pozitivní, cena blízko vstupu.",
+      "note": "−3 %, stop $78 daleko; vyšší ropa je riziko pro aerolinky.",
       "entry": 84.34,
-      "current": 83.28,
-      "pl_pct": -1.3,
+      "current": 81.72,
+      "pl_pct": -3.1,
       "stop": 78.0
     },
     {
       "ticker": "MRK",
       "action": "Drž",
-      "note": "−2,6 %, defenzivní farma, stop $131 daleko.",
+      "note": "Drobná ztráta, defenzivní farma má v rotaci své místo.",
       "entry": 141.57,
-      "current": 137.9,
-      "pl_pct": -2.6,
+      "current": 138.99,
+      "pl_pct": -1.8,
       "stop": 131.0
     },
     {
       "ticker": "VST",
       "action": "Drž",
-      "note": "+2,9 % a teze elektřiny pro AI platí, stop $112 daleko.",
+      "note": "+2,7 %, teze nedotčená; stop $112.",
       "entry": 124.19,
-      "current": 127.76,
-      "pl_pct": 2.9,
+      "current": 127.6,
+      "pl_pct": 2.7,
       "stop": 112.0
-    },
-    {
-      "ticker": "OXY",
-      "action": "Utni",
-      "note": "Ropa padla pod $80 a cena $49,89 je těsně nad stopem $49,5, ropná teze je poškozená.",
-      "entry": 53.39,
-      "current": 49.89,
-      "pl_pct": -6.6,
-      "stop": 49.5
     },
     {
       "ticker": "VLO",
       "action": "Drž",
-      "note": "Levnější ropa zlepšuje marže rafinerií, +3 % a teze platí.",
+      "note": "+2,5 %, rafinérie těží z napětí a stop $298 je daleko.",
       "entry": 323.0,
-      "current": 332.85,
-      "pl_pct": 3.0,
+      "current": 331.09,
+      "pl_pct": 2.5,
       "stop": 298.0
     },
     {
       "ticker": "MPC",
       "action": "Drž",
-      "note": "Nižší vstupní náklady pomáhají rafinérským maržím, cena nad vstupem.",
+      "note": "Cena na vstupu, rafinérská teze platí.",
       "entry": 346.6,
-      "current": 349.26,
-      "pl_pct": 0.8,
+      "current": 344.2,
+      "pl_pct": -0.7,
       "stop": 322.0
     },
     {
       "ticker": "FCX",
       "action": "Drž",
-      "note": "Dnes tlak z downgradu Wells Fargo a slabší mědi, ale stop $44 je daleko; sleduj jednání Trump–Xi.",
+      "note": "Cena na vstupu, stop $44 nedotčen.",
       "entry": 48.55,
-      "current": 49.92,
-      "pl_pct": 2.8,
+      "current": 48.78,
+      "pl_pct": 0.5,
       "stop": 44.0
     },
     {
       "ticker": "CCJ",
       "action": "Drž",
-      "note": "+4,5 % a teze jaderné energie platí, stop $55.5 daleko.",
+      "note": "+3,3 %, teze platí; stop $55.5.",
       "entry": 61.55,
-      "current": 64.31,
-      "pl_pct": 4.5,
+      "current": 63.57,
+      "pl_pct": 3.3,
       "stop": 55.5
     },
     {
       "ticker": "LRCX",
       "action": "Drž",
-      "note": "−2,5 %, stop $168 daleko, polovodiče po pátečním odrazu stabilní.",
+      "note": "−6,6 %, stop $168 blízko; AI výprodej je hlavní riziko, při průrazu utnout.",
       "entry": 186.78,
-      "current": 182.1,
-      "pl_pct": -2.5,
+      "current": 174.49,
+      "pl_pct": -6.6,
       "stop": 168.0
     },
     {
       "ticker": "BABA",
       "action": "Drž",
-      "note": "−4,7 %, ale zítřejší jednání Trump–Xi může být pozitivní katalyzátor; stop $82 dodržet.",
+      "note": "−5,3 %, stop $82 je zhruba 4 % pod cenou.",
       "entry": 90.13,
-      "current": 85.86,
-      "pl_pct": -4.7,
+      "current": 85.35,
+      "pl_pct": -5.3,
       "stop": 82.0
     },
     {
       "ticker": "AEM",
       "action": "Drž",
-      "note": "Zlato mírně klesá ($3 720), ale cena je jen −1,3 % pod vstupem.",
+      "note": "−2 %, stop $156 daleko; zlato slábne (−1 % na $3 707), sleduj.",
       "entry": 170.03,
-      "current": 167.74,
-      "pl_pct": -1.3,
+      "current": 166.48,
+      "pl_pct": -2.1,
       "stop": 156.0
     },
     {
       "ticker": "HWM",
       "action": "Posuň stop na $225",
-      "note": "+9,1 % a cena $237 se blíží cíli $245, zajisti zisk.",
+      "note": "+9,3 % a blízko cíle $245; zajisti zisk.",
       "entry": 217.41,
-      "current": 237.24,
-      "pl_pct": 9.1,
+      "current": 237.61,
+      "pl_pct": 9.3,
       "stop": 197.0
     },
     {
       "ticker": "GS",
       "action": "Drž",
-      "note": "−4,1 %, stop $773 je 2,6 % pod cenou; sleduj ho.",
+      "note": "−6 % a stop $773 je těsně pod cenou; při průrazu utnout.",
       "entry": 828.0,
-      "current": 793.85,
-      "pl_pct": -4.1,
+      "current": 778.32,
+      "pl_pct": -6.0,
       "stop": 773.0
     },
     {
       "ticker": "ETN",
       "action": "Drž",
-      "note": "−1,4 %, teze elektrifikace platí.",
+      "note": "−3,8 %, stop $300 daleko; AI infrastruktura je pod tlakem, ale teze platí.",
       "entry": 330.0,
-      "current": 325.23,
-      "pl_pct": -1.4,
+      "current": 317.45,
+      "pl_pct": -3.8,
       "stop": 300.0
     },
     {
       "ticker": "XOM",
-      "action": "Utni",
-      "note": "Cena $152 je těsně nad stopem $150 a ropa je na minimech od srpna, teze je poškozená.",
+      "action": "Drž",
+      "note": "−4,9 %, stop $150 je velmi blízko; teze o Zálivu stále platí, při průrazu utnout.",
       "entry": 159.0,
-      "current": 152.07,
-      "pl_pct": -4.4,
+      "current": 151.23,
+      "pl_pct": -4.9,
       "stop": 150.0
     },
     {
       "ticker": "MU",
-      "action": "Vezmi zisk",
-      "note": "+14,7 % a cena $798 je na cíli $800, před nadcházejícími výsledky je rozumné realizovat zisk.",
+      "action": "Posuň stop na $680",
+      "note": "+6,3 % a silný trend; zajisti zisk.",
       "entry": 696.0,
-      "current": 797.99,
-      "pl_pct": 14.7,
+      "current": 739.65,
+      "pl_pct": 6.3,
       "stop": 615.0
     },
     {
-      "ticker": "STNG",
-      "action": "Utni",
-      "note": "−8,1 % a cena $75,75 je těsně nad stopem $75, mírové naděje snižují riziko v Hormuzu a tlačí sazby.",
-      "entry": 82.4,
-      "current": 75.75,
-      "pl_pct": -8.1,
-      "stop": 75.0
-    },
-    {
       "ticker": "MRVL",
-      "action": "Posuň stop na $142",
-      "note": "+5,1 % po pátečním AI odrazu, zajisti část zisku.",
+      "action": "Drž",
+      "note": "−1,3 %, stop $128 daleko.",
       "entry": 149.4,
-      "current": 157.0,
-      "pl_pct": 5.1,
+      "current": 147.51,
+      "pl_pct": -1.3,
       "stop": 128.0
     },
     {
       "ticker": "KGC",
       "action": "Drž",
-      "note": "−3,1 %, stop $16.8 daleko, zlato drží nad $3 700.",
+      "note": "−4,7 %, stop $16.8 daleko; zlato slábne, sleduj.",
       "entry": 19.22,
-      "current": 18.62,
-      "pl_pct": -3.1,
+      "current": 18.32,
+      "pl_pct": -4.7,
       "stop": 16.8
-    },
-    {
-      "ticker": "DVN",
-      "action": "Utni",
-      "note": "Cena $40.61 je těsně nad stopem $40.5 a ropa padá, teze je poškozená.",
-      "entry": 43.93,
-      "current": 40.61,
-      "pl_pct": -7.6,
-      "stop": 40.5
     },
     {
       "ticker": "DHT",
       "action": "Drž",
-      "note": "−5,5 %, ale stop $19.8 je daleko; sleduj zprávy z Hormuzu.",
+      "note": "−11 % a cena jen těsně nad stopem $19.8; teze tankerů platí, při průrazu utnout.",
       "entry": 22.5,
-      "current": 21.27,
-      "pl_pct": -5.5,
+      "current": 20.01,
+      "pl_pct": -11.1,
       "stop": 19.8
     },
     {
       "ticker": "SNOW",
       "action": "Drž",
-      "note": "−3 %, stop $262 daleko; výsledky Oracle mohou pohnout softwarem.",
+      "note": "−5,5 %, stop $262 daleko; AI/software tlak.",
       "entry": 294.2,
-      "current": 285.29,
-      "pl_pct": -3.0,
+      "current": 278.1,
+      "pl_pct": -5.5,
       "stop": 262.0
     },
     {
       "ticker": "WPM",
       "action": "Drž",
-      "note": "−1,4 %, zlato a stříbro stabilní.",
+      "note": "−2 %, stop $121 daleko.",
       "entry": 132.28,
-      "current": 130.37,
-      "pl_pct": -1.4,
+      "current": 129.55,
+      "pl_pct": -2.1,
       "stop": 121.0
     },
     {
       "ticker": "GM",
       "action": "Drž",
-      "note": "+1,9 % nad vstupem, stop $77 daleko.",
+      "note": "+1,6 %, teze nedotčena; stop $77.",
       "entry": 81.86,
-      "current": 83.4,
-      "pl_pct": 1.9,
+      "current": 83.2,
+      "pl_pct": 1.6,
       "stop": 77.0
     },
     {
       "ticker": "TM",
       "action": "Drž",
-      "note": "Cena na vstupu, teze nepoškozena.",
+      "note": "−1 %, bez změny teze.",
       "entry": 212.03,
-      "current": 211.56,
-      "pl_pct": -0.2,
+      "current": 210.01,
+      "pl_pct": -1.0,
       "stop": 201.0
     },
     {
       "ticker": "PAAS",
       "action": "Drž",
-      "note": "−3,3 %, stop $32 daleko.",
+      "note": "−4,5 %, stop $32 daleko; sleduj zlato a stříbro.",
       "entry": 35.18,
-      "current": 34.03,
-      "pl_pct": -3.3,
+      "current": 33.6,
+      "pl_pct": -4.5,
       "stop": 32.0
     },
     {
       "ticker": "HUM",
       "action": "Drž",
-      "note": "−4,8 %, stop $395 je 4 % pod cenou; sleduj ho.",
+      "note": "−5,4 %, stop $395 asi 3 % pod cenou.",
       "entry": 432.0,
-      "current": 411.15,
-      "pl_pct": -4.8,
+      "current": 408.82,
+      "pl_pct": -5.4,
       "stop": 395.0
     },
     {
-      "ticker": "IONQ",
-      "action": "Drž",
-      "note": "−14,8 %, ale stop $28.5 stále drží; při porušení okamžitě prodat, AI selloff a sazby jsou riziko.",
-      "entry": 34.64,
-      "current": 29.52,
-      "pl_pct": -14.8,
-      "stop": 28.5
-    },
-    {
       "ticker": "RGTI",
-      "action": "Drž",
-      "note": "−12,9 %, stop $9.8 stále drží; při porušení prodat.",
+      "action": "Utni",
+      "note": "−17 % a cena těsně nad stopem $9.8; spekulativní titul bez zotavení, vyřaď při prvním náznaku průrazu.",
       "entry": 12.03,
-      "current": 10.48,
-      "pl_pct": -12.9,
+      "current": 9.98,
+      "pl_pct": -17.0,
       "stop": 9.8
     },
     {
       "ticker": "AMD",
       "action": "Drž",
-      "note": "−2,1 %, stop $405 daleko.",
+      "note": "−8,5 % a stop $405 je jen ~1 % pod cenou; AI výprodej, při průrazu utnout.",
       "entry": 446.58,
-      "current": 437.12,
-      "pl_pct": -2.1,
+      "current": 408.5,
+      "pl_pct": -8.5,
       "stop": 405.0
     },
     {
       "ticker": "LHX",
       "action": "Drž",
-      "note": "−2,6 %, mírové naděje jsou riziko, stop $250 daleko.",
+      "note": "−2,3 %, obranná teze se zvyšujícím se napětím platí.",
       "entry": 272.25,
-      "current": 265.26,
-      "pl_pct": -2.6,
+      "current": 266.07,
+      "pl_pct": -2.3,
       "stop": 250.0
     },
     {
       "ticker": "MSFT",
       "action": "Drž",
-      "note": "−2,7 %, výsledky Oracle ukážou poptávku po AI cloudu.",
+      "note": "−4,8 %, stop $420 je blízko; při průrazu utnout.",
       "entry": 450.0,
-      "current": 438.01,
-      "pl_pct": -2.7,
+      "current": 428.19,
+      "pl_pct": -4.8,
       "stop": 420.0
     },
     {
       "ticker": "SAP",
       "action": "Drž",
-      "note": "−2,8 %, stop $188 daleko.",
+      "note": "−4 %, stop $188 daleko.",
       "entry": 204.46,
-      "current": 198.68,
-      "pl_pct": -2.8,
+      "current": 196.05,
+      "pl_pct": -4.1,
       "stop": 188.0
     },
     {
       "ticker": "ADBE",
       "action": "Drž",
-      "note": "−4 %, stop $198 je 5,6 % pod cenou.",
+      "note": "−6,3 %, stop $198 je ~3 % pod cenou.",
       "entry": 218.6,
-      "current": 209.79,
-      "pl_pct": -4.0,
+      "current": 204.93,
+      "pl_pct": -6.3,
       "stop": 198.0
     },
     {
       "ticker": "NEM",
       "action": "Drž",
-      "note": "−5,7 % a stop $102 je jen 3 % pod cenou; při porušení prodat.",
+      "note": "−7,3 %, stop $102 je ~1 % pod cenou; zlato slábne, při průrazu utnout.",
       "entry": 111.58,
-      "current": 105.23,
-      "pl_pct": -5.7,
+      "current": 103.45,
+      "pl_pct": -7.3,
       "stop": 102.0
     },
     {
       "ticker": "NVDA",
       "action": "Drž",
-      "note": "Vyšetřování vývozu do Číny je riziko, ale zítřejší jednání Trump–Xi může pomoci; stop $120 daleko.",
+      "note": "−5,5 %; akcie je na minimech od května 2025 a stop $120 je blízko, při průrazu utnout.",
       "entry": 130.75,
-      "current": 128.34,
-      "pl_pct": -1.8,
+      "current": 123.62,
+      "pl_pct": -5.5,
       "stop": 120.0
     },
     {
       "ticker": "TSLA",
       "action": "Drž",
-      "note": "−1,8 %, dnes +1,5 % předtrhem, stop $340 daleko.",
+      "note": "−2,5 %, stop $340 daleko.",
       "entry": 371.79,
-      "current": 365.0,
-      "pl_pct": -1.8,
+      "current": 362.57,
+      "pl_pct": -2.5,
       "stop": 340.0
     },
     {
       "ticker": "COHR",
-      "action": "Posuň stop na $240",
-      "note": "+12,8 % a cena $267 se blíží cíli $285, zajisti zisk.",
+      "action": "Posuň stop na $237",
+      "note": "+6,3 %, zajisti vstup.",
       "entry": 237.2,
-      "current": 267.53,
-      "pl_pct": 12.8,
+      "current": 252.12,
+      "pl_pct": 6.3,
       "stop": 212.0
     },
     {
       "ticker": "INTC",
       "action": "Drž",
-      "note": "−2,1 %, stop $50 daleko.",
+      "note": "−6,8 %, stop $50 je ~4 % pod cenou.",
       "entry": 55.64,
-      "current": 54.48,
-      "pl_pct": -2.1,
+      "current": 51.86,
+      "pl_pct": -6.8,
       "stop": 50.0
     },
     {
       "ticker": "AZO",
       "action": "Drž",
-      "note": "−2,6 %, stop $3000 daleko.",
+      "note": "−2,8 %, defenzivní teze, stop $3000 daleko.",
       "entry": 3221.65,
-      "current": 3136.97,
-      "pl_pct": -2.6,
+      "current": 3132.81,
+      "pl_pct": -2.8,
       "stop": 3000.0
     },
     {
       "ticker": "T",
       "action": "Drž",
-      "note": "+1,6 % a defenzivní titul, teze platí.",
+      "note": "+1,2 %, defenzivní titul vhodný pro rotaci.",
       "entry": 22.28,
-      "current": 22.64,
-      "pl_pct": 1.6,
+      "current": 22.55,
+      "pl_pct": 1.2,
       "stop": 20.6
     },
     {
       "ticker": "TOL",
       "action": "Drž",
-      "note": "Vyšší sazby jsou riziko pro stavitele, ale pokles jen −1,3 %, stop $126 daleko.",
+      "note": "−3,5 %, vyšší sazby jsou rizikem pro stavitele; stop $126.",
       "entry": 137.74,
-      "current": 135.98,
-      "pl_pct": -1.3,
+      "current": 132.86,
+      "pl_pct": -3.5,
       "stop": 126.0
     },
     {
       "ticker": "BAC",
       "action": "Drž",
-      "note": "−3,1 %, stop $44.2 je 2 % pod cenou; při porušení prodat.",
+      "note": "−4,9 % a stop $44.2 je skoro na ceně; při průrazu utnout.",
       "entry": 46.55,
-      "current": 45.12,
-      "pl_pct": -3.1,
+      "current": 44.26,
+      "pl_pct": -4.9,
       "stop": 44.2
-    },
-    {
-      "ticker": "B",
-      "action": "Drž",
-      "note": "−5,8 %, stop $33.8 je 1,2 % pod cenou; při porušení prodat.",
-      "entry": 36.28,
-      "current": 34.19,
-      "pl_pct": -5.8,
-      "stop": 33.8
     },
     {
       "ticker": "PLTR",
       "action": "Drž",
-      "note": "−3,1 %, AI selloff, stop $170 daleko.",
+      "note": "−6,6 %, stop $170 je ~3 % pod cenou; AI nálada tlačí.",
       "entry": 188.41,
-      "current": 182.5,
-      "pl_pct": -3.1,
+      "current": 175.89,
+      "pl_pct": -6.6,
       "stop": 170.0
     },
     {
       "ticker": "VRT",
       "action": "Drž",
-      "note": "−4,3 %, stop $165 daleko; výsledky Oracle ukážou AI poptávku.",
+      "note": "−7,8 %, stop $165 je ~3 % pod cenou.",
       "entry": 185.03,
-      "current": 177.06,
-      "pl_pct": -4.3,
+      "current": 170.58,
+      "pl_pct": -7.8,
       "stop": 165.0
     },
     {
       "ticker": "CIEN",
-      "action": "Posuň stop na $240",
-      "note": "+10,6 % a cena $259 se blíží cíli $290, zajisti zisk.",
+      "action": "Posuň stop na $234",
+      "note": "+6,7 %, zajisti vstup.",
       "entry": 234.36,
-      "current": 259.12,
-      "pl_pct": 10.6,
+      "current": 249.96,
+      "pl_pct": 6.7,
       "stop": 215.0
     },
     {
       "ticker": "NEE",
       "action": "Drž",
-      "note": "−2,1 %, vyšší sazby jsou riziko, stop $77.5 daleko.",
+      "note": "−2,6 %, stop $77.5 daleko.",
       "entry": 82.43,
-      "current": 80.73,
-      "pl_pct": -2.1,
+      "current": 80.28,
+      "pl_pct": -2.6,
       "stop": 77.5
     },
     {
       "ticker": "JNJ",
       "action": "Drž",
-      "note": "+1,1 %, dnes −1,4 % kvůli neúspěchu studie milvexianu, ale dopad je malý; stop $243 daleko.",
+      "note": "+0,9 %, defenzivní teze funguje.",
       "entry": 257.19,
-      "current": 259.99,
-      "pl_pct": 1.1,
+      "current": 259.54,
+      "pl_pct": 0.9,
       "stop": 243.0
     },
     {
       "ticker": "LLY",
       "action": "Drž",
-      "note": "Cena na vstupu, teze platí.",
+      "note": "−0,5 %, bez změny.",
       "entry": 1369.98,
-      "current": 1371.09,
-      "pl_pct": 0.1,
+      "current": 1363.35,
+      "pl_pct": -0.5,
       "stop": 1270.0
     },
     {
       "ticker": "UAL",
       "action": "Drž",
-      "note": "Nižší ropa je pozitivní, cena blízko vstupu.",
+      "note": "−3,7 %, vyšší ropa je riziko; stop $102 daleko.",
       "entry": 113.0,
-      "current": 111.14,
-      "pl_pct": -1.7,
+      "current": 108.84,
+      "pl_pct": -3.7,
       "stop": 102.0
     },
     {
       "ticker": "CCL",
       "action": "Drž",
-      "note": "−4,3 %, ale levnější palivo pomáhá; stop $27.4 je 5 % pod cenou.",
+      "note": "−6,1 %, stop $27.4 je ~4 % pod cenou; citlivé na ropu.",
       "entry": 30.27,
-      "current": 28.95,
-      "pl_pct": -4.3,
+      "current": 28.42,
+      "pl_pct": -6.1,
       "stop": 27.4
     },
     {
       "ticker": "AVGO",
-      "action": "Posuň stop na $335",
-      "note": "+3,3 % po pátečním skoku o 8,7 %, zajisti zisk nad vstupem.",
+      "action": "Drž",
+      "note": "−0,8 %, stop $318 daleko.",
       "entry": 350.8,
-      "current": 362.32,
-      "pl_pct": 3.3,
+      "current": 348.12,
+      "pl_pct": -0.8,
       "stop": 318.0
     },
     {
       "ticker": "FDX",
       "action": "Drž",
-      "note": "−0,5 %, nižší palivo pomáhá, stop $278 daleko.",
+      "note": "−1,2 %, bez změny teze.",
       "entry": 297.66,
-      "current": 296.12,
-      "pl_pct": -0.5,
+      "current": 294.15,
+      "pl_pct": -1.2,
       "stop": 278.0
     },
     {
       "ticker": "CAT",
       "action": "Drž",
-      "note": "+2,1 % a teze platí, stop $495 daleko.",
+      "note": "+0,4 %, stop $495 daleko.",
       "entry": 530.0,
-      "current": 541.12,
-      "pl_pct": 2.1,
+      "current": 532.2,
+      "pl_pct": 0.4,
       "stop": 495.0
+    },
+    {
+      "ticker": "ORCL",
+      "action": "Drž",
+      "note": "Oracle po zveřejnění výsledků vzrostl po obchodní době o ~6 % (cloud více než dvojnásobný), teze potvrzena.",
+      "entry": 102.96,
+      "current": 98.6,
+      "pl_pct": -4.2,
+      "stop": 91.0
+    },
+    {
+      "ticker": "BKR",
+      "action": "Drž",
+      "note": "−1 %, energetická servisní teze platí; stop $43.3 je blízko.",
+      "entry": 45.08,
+      "current": 44.62,
+      "pl_pct": -1.0,
+      "stop": 43.3
+    },
+    {
+      "ticker": "BMY",
+      "action": "Utni",
+      "note": "Podle zpráv klesla BMY o ~8 % na neúspěchu studie mrtvice; teze je narušena a stop $51.5 je nejspíš na hraně, ověř cenu před otevřením.",
+      "entry": 55.09,
+      "current": 54.87,
+      "pl_pct": -0.4,
+      "stop": 51.5
+    },
+    {
+      "ticker": "BA",
+      "action": "Drž",
+      "note": "−0,5 %, stop $143 daleko.",
+      "entry": 151.92,
+      "current": 151.17,
+      "pl_pct": -0.5,
+      "stop": 143.0
     }
   ],
-  "generated_at": "2026-12-14"
+  "generated_at": "2026-12-15"
 }
