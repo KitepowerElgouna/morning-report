@@ -1,365 +1,133 @@
 {
-  "date": "25. prosince 2026",
-  "summary": "Americké trhy jsou dnes zavřené; 24. 12. S&P 500 přidal 0,71 % na 7 430,93 díky uvolnění obchodního napětí s Čínou, zatímco čipy zaostaly a Fed po zvýšení sazeb na 4,00–4,25 % drží tlak na drahé a zadlužené tituly. Jde o KRÁTKODOBÉ RIZIKOVÉ tipy pro „satelitní“ peníze: fair value je konsensus analytiků, tedy orientační vodítko, ne investiční rada, a časté přetrádování škodí. Nejdřív řešte prodeje (hlavně RHM, podle posledního závěru pod stopem) a teprve potom nákupy: otevřených tipů je přes sto, takže i malé pozice v součtu daleko přesahují rozumný satelit. Follow-up vychází hlavně z vámi uvedených cen, stopů a cílů; zprávy a ceny jsem ověřil jen u části pozic.",
+  "date": "28. prosince 2026",
+  "summary": "Makro: nálada je před otevřením opatrná (futures na S&P asi -0,4 %, na Nasdaq asi -0,7 %), protože Fed po prosincovém zvýšení na 4,00–4,25 % může v lednu přidat znovu, 10letý výnos je kolem 5 %, spor s Čínou o čipy se vyostřuje a Brent drží kolem 90 USD. Jde o KRÁTKODOBÉ RIZIKOVÉ tipy pro „satelitní“ peníze: drž stop-lossy a velikost pozice, časté přetrádování škodí, a fair value je jen konsensus analytiků, tedy orientační vodítko, ne investiční rada. Ceny jsou závěry z 24. 12., takže po otevření je před vstupem zkontroluj; u otevřených tipů vycházím hlavně z cen ze zadání, stopů, cílů a makro tezí, ne z nových zpráv ke každé firmě. Otevřených tipů je přes 100, takže je nelze držet všechny ani zdaleka v maximální velikosti; hlídej celkovou expozici a hlavně souběh v čipech, energiích a bankách.",
   "sources": [
     "StockAnalysis.com",
     "Finviz",
-    "MarketBeat",
-    "The Motley Fool",
-    "Yahoo Finance",
     "CNBC",
-    "NPR",
-    "The National",
-    "Asia Times",
-    "Washington Times",
-    "GuruFocus",
-    "Kiplinger",
-    "Trefis",
-    "Investing.com",
-    "Admiral Markets",
-    "aktiencheck.de",
-    "Schaeffer's Research"
+    "ABC News",
+    "Yahoo Finance",
+    "Business Recorder (přebírá Reuters)",
+    "Fox Business",
+    "Benzinga",
+    "SquawkNews",
+    "RaspberryTrades"
   ],
   "firms": [
     {
-      "name": "Marathon Petroleum",
-      "ticker": "MPC",
-      "region": "usa",
-      "sector": "energy",
-      "recommendation": "Koupit",
-      "price": {
-        "current": "$366.14",
-        "fair_value": "$420.00",
-        "discount": "+14.7% upside",
-        "signal": "Levná rafinerie",
-        "signal_reason": "Nízké P/E a riziko v Hormuzu, akcie je přitom asi 26 % pod ročním maximem.",
-        "buy_zone": {
-          "low": "$355",
-          "high": "$368"
-        }
-      },
-      "moat": {
-        "score": "6",
-        "verdict": "Střední",
-        "summary": "Velká rafinérská síť se těžko replikuje, marže jsou ale cyklické."
-      },
-      "intrinsic": {
-        "annual_return": "+12%",
-        "verdict": "orientační odhad",
-        "summary": "Potenciál stojí na tom, že rafinérské marže vydrží i v roce 2027.",
-        "risk": "3"
-      },
-      "metrics": {
-        "Aktuální cena": "$366.14",
-        "Fair value (cíl analytiků)": "$420.00",
-        "P/E": "7.3",
-        "Beta": "0.57",
-        "52t max/min": "$493.98 / $161.93"
-      },
-      "indicators": {
-        "P/E": {
-          "value": "7.3",
-          "note": "Levné"
-        },
-        "Beta": {
-          "value": "0.57",
-          "note": "Defenzivní"
-        },
-        "Div. yield": {
-          "value": "1.20%",
-          "note": "Dividenda"
-        },
-        "Net Margin": {
-          "value": "8.34%",
-          "note": "Cyklická marže"
-        }
-      },
-      "analysis": "Marathon je velký americký zpracovatel ropy; teze je, že napětí kolem Íránu drží trh s palivy napjatý. StockAnalysis uvádí cíl $420, Finviz $431, beru nižší. Pozor: v prosinci několik domů cíle snížilo (JPMorgan na $378, Morgan Stanley na $395), takže skutečný prostor může být menší.",
-      "trade": {
-        "action": "Koupit",
-        "horizon": "2–6 týdnů",
-        "entry": "$355–368",
-        "stop_loss": "$342",
-        "target": "$398",
-        "position_size": "max 3 % satelitu (jen pokud nemáte převáženou energii)",
-        "risk_level": "3",
-        "catalyst": "Útoky na lodě v Hormuzském průlivu a Brent kolem $90; výsledky 2. 2. 2027.",
-        "action_note": "V pondělí kupte jen v pásmu vstupu; pokud ropa po víkendu prudce spadne, počkejte."
-      },
-      "pros": [
-        "P/E kolem 7",
-        "Konsensus Buy",
-        "Roční výkonnost přes +100 % ukazuje silný dlouhodobý trend"
-      ],
-      "cons": [
-        "Za čtvrtletí −7 % a řada snížených cílů",
-        "Deeskalace s Íránem by srazila energetický sektor"
-      ]
-    },
-    {
-      "name": "Vertex Pharmaceuticals",
-      "ticker": "VRTX",
+      "name": "The Cigna Group",
+      "ticker": "CI",
       "region": "usa",
       "sector": "healthcare",
       "recommendation": "Koupit",
       "price": {
-        "current": "$525.41",
-        "fair_value": "$598.14",
-        "discount": "+13.8% upside",
-        "signal": "Defenzivní růst",
-        "signal_reason": "Nízká beta a prosincová vlna zvýšených doporučení.",
+        "current": "$264.71",
+        "fair_value": "$341.78",
+        "discount": "+29.1% upside",
+        "signal": "Levná defenziva",
+        "signal_reason": "Nízké ocenění a beta pod 0,3 se hodí do trhu, který tíží sazby a geopolitika.",
         "buy_zone": {
-          "low": "$515",
-          "high": "$528"
-        }
-      },
-      "moat": {
-        "score": "9",
-        "verdict": "Silný",
-        "summary": "Dominantní pozice v léčbě cystické fibrózy chráněná patenty."
-      },
-      "intrinsic": {
-        "annual_return": "+12%",
-        "verdict": "orientační odhad",
-        "summary": "Výnos závisí na stabilním základu v cystické fibróze a úspěchu nových léků.",
-        "risk": "2"
-      },
-      "metrics": {
-        "Aktuální cena": "$525.41",
-        "Fair value (cíl analytiků)": "$598.14",
-        "P/E": "33.8",
-        "Beta": "0.31",
-        "52t max/min": "$571.75 / $412.27"
-      },
-      "indicators": {
-        "P/E": {
-          "value": "33.8",
-          "note": "Drahé"
-        },
-        "Beta": {
-          "value": "0.31",
-          "note": "Defenzivní"
-        },
-        "Div. yield": {
-          "value": "0%",
-          "note": "Nevyplácí"
-        },
-        "Net Margin": {
-          "value": "30.7%",
-          "note": "Vysoká"
-        }
-      },
-      "analysis": "Vertex je biotechnologická firma s vysoce ziskovou franšízou v cystické fibróze. V prostředí vysokých sazeb a nervozity kolem čipů dává portfoliu protiváhu. Stifel v prosinci zvýšil doporučení na Buy (cíl $625) a Morgan Stanley zvedl cíl na $664.",
-      "trade": {
-        "action": "Koupit",
-        "horizon": "3–8 týdnů",
-        "entry": "$515–528",
-        "stop_loss": "$495",
-        "target": "$565",
-        "position_size": "max 3 % satelitu",
-        "risk_level": "2",
-        "catalyst": "Nedávná zvýšení cílů a přesun k defenzivním titulům při 10letém výnosu kolem 5 %.",
-        "action_note": "Zadejte limitní nákup do $528 a hned k němu stop $495."
-      },
-      "pros": [
-        "Silná čistá marže",
-        "Nízká závislost na čipové a obchodní válce",
-        "Ziskové revize analytiků"
-      ],
-      "cons": [
-        "Vyšší valuace",
-        "Klinické a regulatorní riziko"
-      ]
-    },
-    {
-      "name": "PDD Holdings",
-      "ticker": "PDD",
-      "region": "asia",
-      "sector": "consumer",
-      "recommendation": "Koupit",
-      "price": {
-        "current": "$90.13",
-        "fair_value": "$113.63",
-        "discount": "+26.1% upside",
-        "signal": "Levná Čína",
-        "signal_reason": "Prodloužené obchodní příměří snižuje riziko pro čínské e-shopy, byť odveta za čipový zákon hrozí.",
-        "buy_zone": {
-          "low": "$87.50",
-          "high": "$91"
+          "low": "$258",
+          "high": "$267"
         }
       },
       "moat": {
         "score": "6",
         "verdict": "Střední",
-        "summary": "Cenová síla Pinduoduo a Temu je velká, konkurence a regulace také."
+        "summary": "Velké měřítko ve zdravotním pojištění a správě lékových benefitů, ale s regulatorním rizikem."
       },
       "intrinsic": {
-        "annual_return": "+15%",
+        "annual_return": "+14%",
         "verdict": "orientační odhad",
-        "summary": "Nízké P/E dává prostor k přecenění, pokud se neobnoví obchodní spor.",
-        "risk": "4"
+        "summary": "Návratnost stojí na růstu zisku a přecenění z nízkého násobku.",
+        "risk": "2"
       },
       "metrics": {
-        "Aktuální cena": "$90.13",
-        "Fair value (cíl analytiků)": "$113.63",
-        "P/E": "9.7",
-        "Beta": "-0.11",
-        "52t max/min": "$125.36 / $71.94"
+        "Aktuální cena": "$264.71",
+        "Fair value (cíl analytiků)": "$341.78",
+        "P/E": "11.7",
+        "Beta": "0.28",
+        "52t max/min": "$318.05 / $242.75"
       },
       "indicators": {
         "P/E": {
-          "value": "9.7",
+          "value": "11.7",
           "note": "Levné"
         },
         "Beta": {
-          "value": "-0.11",
-          "note": "Nízká korelace s trhem, riziko je ale vysoké"
+          "value": "0.28",
+          "note": "Defenzivní"
         },
         "Div. yield": {
-          "value": "0%",
-          "note": "Nevyplácí"
-        },
-        "Net Margin": {
-          "value": "20.5%",
-          "note": "Silná"
-        }
-      },
-      "analysis": "PDD provozuje Pinduoduo a Temu. Trh ji oceňuje s diskontem kvůli čínskému a celnímu riziku, které prodloužení příměří částečně zmírňuje. Nízká beta neznamená bezpečí: v prosinci akcie během dne spadla asi o 5 % po zprávě o prodeji akcií spřízněným subjektem, kterou jsem neověřil v podání.",
-      "trade": {
-        "action": "Koupit",
-        "horizon": "2–6 týdnů",
-        "entry": "$87.50–91",
-        "stop_loss": "$83.50",
-        "target": "$102",
-        "position_size": "max 2 % satelitu",
-        "risk_level": "4",
-        "catalyst": "Prodloužení příměří USA–Čína do července 2027.",
-        "action_note": "Kupte menší pozici a při ostré čínské odvetě za čipový zákon nepřikupujte."
-      },
-      "pros": [
-        "P/E pod 10",
-        "Konsensus Buy od desítek analytiků",
-        "Vysoká čistá marže"
-      ],
-      "cons": [
-        "Geopolitické a regulatorní riziko",
-        "Zpomalující růst tržeb"
-      ]
-    },
-    {
-      "name": "KKR & Co.",
-      "ticker": "KKR",
-      "region": "usa",
-      "sector": "finance",
-      "recommendation": "Koupit",
-      "price": {
-        "current": "$94.18",
-        "fair_value": "$120.86",
-        "discount": "+28.3% upside",
-        "signal": "Odraz po výprodeji",
-        "signal_reason": "Akcie je asi 31 % pod ročním maximem a firma ohlásila rekordní investiční zisky za 4. čtvrtletí.",
-        "buy_zone": {
-          "low": "$91",
-          "high": "$94.50"
-        }
-      },
-      "moat": {
-        "score": "7",
-        "verdict": "Dobrý",
-        "summary": "Velká značka v alternativních investicích s dlouhodobě vázaným kapitálem."
-      },
-      "intrinsic": {
-        "annual_return": "+15%",
-        "verdict": "orientační odhad",
-        "summary": "Potenciál závisí na oživení transakcí a na tom, že výnosy dluhopisů přestanou růst.",
-        "risk": "4"
-      },
-      "metrics": {
-        "Aktuální cena": "$94.18",
-        "Fair value (cíl analytiků)": "$120.86",
-        "P/E": "27.6",
-        "Beta": "1.69",
-        "52t max/min": "$137.28 / $82.67"
-      },
-      "indicators": {
-        "P/E": {
-          "value": "27.6 (forward 10.6)",
-          "note": "Férové"
-        },
-        "Beta": {
-          "value": "1.69",
-          "note": "Volatilní"
-        },
-        "Div. yield": {
-          "value": "0.83%",
+          "value": "2.36%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "14.3%",
-          "note": "Kolísá podle trhů"
+          "value": "2.09%",
+          "note": "Nízká marže, typická pro obor"
         }
       },
-      "analysis": "KKR spravuje private equity, úvěrové a infrastrukturní fondy. Je to páková sázka na širší rally, ale vysoké výnosy dluhopisů sektor tlačí dolů. Kolem 19.–20. 12. se objevilo podání k prodeji 5,81 mil. akcií, jehož důvod jsem nezjistil.",
+      "analysis": "Cigna je zdravotní pojišťovna a správce lékových benefitů. Zapadá do teze o rotaci do defenzivy při vysokých sazbách; za poslední týden přidala 4,3 %. Cíle ze dvou zdrojů se téměř shodují (StockAnalysis 342,24 USD, Finviz 341,78 USD).",
       "trade": {
         "action": "Koupit",
         "horizon": "2–6 týdnů",
-        "entry": "$91–94.50",
-        "stop_loss": "$86.50",
-        "target": "$106",
-        "position_size": "max 2 % satelitu",
-        "risk_level": "4",
-        "catalyst": "Výhled přes $2,75 mld. investičních zisků za 4. čtvrtletí a široká vánoční rally.",
-        "action_note": "Vstupte jen limitem a před zápisem z Fedu 30. 12. berte nejvýš polovinu pozice."
+        "entry": "$258–267",
+        "stop_loss": "$249",
+        "target": "$290",
+        "position_size": "max 4 % satelitu",
+        "risk_level": "2",
+        "catalyst": "Teze sazby a risk-off: přesun do levných defenzivních titulů; výsledky 4. února.",
+        "action_note": "Kup limitem do 267 USD a stop dej na 249 USD."
       },
       "pros": [
-        "Velký prostor k cíli",
-        "Konsensus Buy",
-        "Rekordní výhled investičních zisků"
+        "Forward P/E kolem 8",
+        "Velmi nízká beta",
+        "Konsensus Buy a upside kolem 29 %"
       ],
       "cons": [
-        "Citlivost na sazby",
-        "Vysoká beta"
+        "Politický a regulatorní tlak na správce lékových benefitů",
+        "Za poslední rok je akcie mírně v minusu"
       ]
     },
     {
       "name": "Energy Fuels",
       "ticker": "UUUU",
       "region": "usa",
-      "sector": "industry",
+      "sector": "energy",
       "recommendation": "Sledovat",
       "price": {
         "current": "$6.75",
         "fair_value": "n/a",
         "discount": "cíl neověřen",
-        "signal": "Spekulace na vzácné zeminy",
-        "signal_reason": "Hrozba čínského zákazu vývozu a zákaz čínských magnetů pro Pentagon od 1. 1.",
+        "signal": "Momentum ze vzácných zemin",
+        "signal_reason": "Hrozba čínského zákazu vývozu vzácných zemin zvedá zájem o západní dodavatele.",
         "buy_zone": {
-          "low": "$6.30",
-          "high": "$6.80"
+          "low": "$6.40",
+          "high": "$6.95"
         }
       },
       "moat": {
         "score": "4",
-        "verdict": "Slabší",
-        "summary": "Vzácná zpracovatelská kapacita v USA, ale firma je ztrátová."
+        "verdict": "Strategická aktiva",
+        "summary": "Mlýn White Mesa je vzácné americké zpracovatelské aktivum, ekonomika ale zatím není prokázaná."
       },
       "intrinsic": {
         "annual_return": "+20%",
         "verdict": "orientační odhad",
-        "summary": "Hodnota stojí na budoucích projektech, rozptyl výsledků je extrémní.",
+        "summary": "Velmi nejistý scénář závislý na politice, financování a provedení akvizic.",
         "risk": "5"
       },
       "metrics": {
         "Aktuální cena": "$6.75",
         "Fair value (cíl analytiků)": "$17.38",
-        "P/E": "n/a",
+        "P/E": "n/a (ztráta)",
         "Beta": "1.99",
         "52t max/min": "$27.90 / $4.72"
       },
       "indicators": {
         "P/E": {
           "value": "n/a",
-          "note": "Ztrátová"
+          "note": "Drahé vzhledem k tržbám, firma je ve ztrátě"
         },
         "Beta": {
           "value": "1.99",
@@ -367,192 +135,372 @@
         },
         "Div. yield": {
           "value": "0%",
-          "note": "Nevyplácí"
+          "note": "Dividenda se nevyplácí"
         },
         "Net Margin": {
-          "value": "n/a",
-          "note": "Hluboce záporná"
+          "value": "-99.99%",
+          "note": "Hluboká ztráta"
         }
       },
-      "analysis": "Energy Fuels těží uran a buduje zpracování vzácných zemin. Cíle se hodně liší ($17,38 StockAnalysis, $18,12 MarketBeat, $20,48 Finviz) a mohou být zastaralé: B. Riley 11. 12. snížil cíl na $13 a Zacks podle zprávy z 22. 12. dal Strong Sell. Berte to jako spekulaci na zprávy, ne jako hodnotovou investici.",
+      "analysis": "Energy Fuels těží uran a buduje řetězec vzácných zemin. Čína podle Reuters zvažuje zpřísnění vývozu až po úplný zákaz v reakci na americký čipový zákon. Cíle se liší (StockAnalysis 17,38 USD, Finviz 20,48 USD), beru nižší; koreluje s otevřenými tipy MP a USAR.",
       "trade": {
         "action": "Sledovat",
         "horizon": "1–4 týdny",
-        "entry": "$6.30–6.80",
-        "stop_loss": "$5.70",
-        "target": "$8.40",
-        "position_size": "max 1 % satelitu (s MP a USAR jde o jeden společný risk)",
+        "entry": "$6.40–6.95",
+        "stop_loss": "$5.75",
+        "target": "$8.50",
+        "position_size": "max 2 % satelitu",
         "risk_level": "5",
-        "catalyst": "Rozhodnutí o čipovém zákonu do 1. 1. a možná čínská odveta.",
-        "action_note": "Jen malý limitní nákup; pokud Čína odvetu vyloučí, obchod rušte."
+        "catalyst": "Čipový zákon má platit od 1. 1. a čeká se na odvetu Číny.",
+        "action_note": "Nehoň gap nad 6,95 USD; když MP a USAR už držíš, vezmi jen poloviční pozici."
       },
       "pros": [
-        "Přímý zájemce o nečínské dodávky",
-        "Silný zpravodajský katalyzátor",
-        "Nízká cena vůči ročnímu maximu"
+        "Přímý příjemce čínských omezení",
+        "Za poslední týden +21 %",
+        "Vysoký short (kolem 25 % free floatu) může zesílit růst"
       ],
       "cons": [
-        "Ztrátovost a propad asi 56 % za rok",
-        "Příměří USA–Čína může tezi rychle oslabit"
+        "Ztrátovost a riziko ředění",
+        "Prodloužené příměří USA–Čína může momentum rychle zchladit"
       ]
     },
     {
-      "name": "ASML Holding",
-      "ticker": "ASML",
-      "region": "europe",
-      "sector": "tech",
+      "name": "Morgan Stanley",
+      "ticker": "MS",
+      "region": "usa",
+      "sector": "finance",
       "recommendation": "Koupit",
       "price": {
-        "current": "$1344.54",
-        "fair_value": "$1970.97",
-        "discount": "+46.6% upside",
-        "signal": "Nákup až po potvrzení",
-        "signal_reason": "Čipový zákon srazil cenu, ale cíle analytiků ho nemusí ještě zohledňovat.",
+        "current": "$168.66",
+        "fair_value": "$208.91",
+        "discount": "+23.9% upside",
+        "signal": "Zlevněná kvalita",
+        "signal_reason": "Akcie je asi 27 % pod ročním maximem a má rozumné P/E.",
         "buy_zone": {
-          "low": "$1280",
-          "high": "$1360"
+          "low": "$164",
+          "high": "$170"
         }
       },
       "moat": {
-        "score": "10",
-        "verdict": "Výjimečný",
-        "summary": "Monopol na EUV litografii."
+        "score": "8",
+        "verdict": "Silný",
+        "summary": "Velká správa majetku dává stabilní poplatky vedle investičního bankovnictví."
+      },
+      "intrinsic": {
+        "annual_return": "+13%",
+        "verdict": "orientační odhad",
+        "summary": "Kombinace dividendy, růstu zisku a mírného přecenění.",
+        "risk": "3"
+      },
+      "metrics": {
+        "Aktuální cena": "$168.66",
+        "Fair value (cíl analytiků)": "$208.91",
+        "P/E": "13.4",
+        "Beta": "1.23",
+        "52t max/min": "$232.25 / $152.80"
+      },
+      "indicators": {
+        "P/E": {
+          "value": "13.4",
+          "note": "Férové"
+        },
+        "Beta": {
+          "value": "1.23",
+          "note": "Volatilní"
+        },
+        "Div. yield": {
+          "value": "2.73%",
+          "note": "Dividenda (Finviz uvádí 2.55%)"
+        },
+        "Net Margin": {
+          "value": "25.6%",
+          "note": "Finviz uvádí 15.2%, liší se metodika"
+        }
+      },
+      "analysis": "Morgan Stanley je investiční banka a správce majetku. Vyšší sazby podporují úrokový výnos z klientských vkladů, ale mohou brzdit obchody na kapitálových trzích. Cíle: StockAnalysis 208,91 USD, Finviz 214,17 USD; beru nižší.",
+      "trade": {
+        "action": "Koupit",
+        "horizon": "2–4 týdny",
+        "entry": "$164–170",
+        "stop_loss": "$157",
+        "target": "$186",
+        "position_size": "max 4 % satelitu",
+        "risk_level": "3",
+        "catalyst": "Teze Fed: vyšší sazby déle; výsledky 14. ledna.",
+        "action_note": "Kup po částech a před výsledky zvaž ubrání."
+      },
+      "pros": [
+        "Upside kolem 24 %",
+        "Dividenda",
+        "Blízký katalyzátor ve výsledcích"
+      ],
+      "cons": [
+        "Prudší utahování Fedu může zastavit IPO a fúze",
+        "Většina ratingů u Finvizu je Hold (7 z 11)"
+      ]
+    },
+    {
+      "name": "Kratos Defense & Security",
+      "ticker": "KTOS",
+      "region": "usa",
+      "sector": "industry",
+      "recommendation": "Koupit",
+      "price": {
+        "current": "$33.60",
+        "fair_value": "$69.81",
+        "discount": "+107.8% upside",
+        "signal": "Obrat po propadu",
+        "signal_reason": "Po pádu asi o 58 % za rok se vrací zájem kolem dronů a hypersoniky.",
+        "buy_zone": {
+          "low": "$32",
+          "high": "$34.5"
+        }
+      },
+      "moat": {
+        "score": "5",
+        "verdict": "Specializace",
+        "summary": "Silná pozice v bezpilotních cílech, dronech a hypersonických programech."
+      },
+      "intrinsic": {
+        "annual_return": "+18%",
+        "verdict": "orientační odhad",
+        "summary": "Hodnota závisí na prudkém růstu zakázek a marží.",
+        "risk": "4"
+      },
+      "metrics": {
+        "Aktuální cena": "$33.60",
+        "Fair value (cíl analytiků)": "$69.81",
+        "P/E": "274",
+        "Beta": "1.26",
+        "52t max/min": "$134.00 / $26.60"
+      },
+      "indicators": {
+        "P/E": {
+          "value": "274 (forward cca 30–33)",
+          "note": "Drahé"
+        },
+        "Beta": {
+          "value": "1.26",
+          "note": "Volatilní"
+        },
+        "Div. yield": {
+          "value": "0%",
+          "note": "Dividenda se nevyplácí"
+        },
+        "Net Margin": {
+          "value": "1.34%",
+          "note": "Velmi tenká"
+        }
+      },
+      "analysis": "Kratos vyrábí drony, satelitní a raketové technologie. Napětí kolem Tchaj-wanu a Íránu drží poptávku po levných bezpilotních systémech. Cíle: Finviz 69,81 USD, StockAnalysis 70,88 USD; beru nižší.",
+      "trade": {
+        "action": "Koupit",
+        "horizon": "2–6 týdnů",
+        "entry": "$32–34.5",
+        "stop_loss": "$29.5",
+        "target": "$40",
+        "position_size": "max 2,5 % satelitu",
+        "risk_level": "4",
+        "catalyst": "Teze Tchaj-wan a obrana: zrychlování nákupu dronů a asi 200 mil. USD financování hypersoniky.",
+        "action_note": "Začni polovinou pozice a zbytek přidej jen nad 35 USD."
+      },
+      "pros": [
+        "Strong Buy od drtivé většiny analytiků",
+        "Přímá expozice na drony",
+        "Cena blíž ročnímu minimu než maximu"
+      ],
+      "cons": [
+        "Extrémně vysoké P/E",
+        "Obranný sektor byl v prosinci pod prodejním tlakem a řeší rozpočtové riziko"
+      ]
+    },
+    {
+      "name": "GlobalFoundries",
+      "ticker": "GFS",
+      "region": "usa",
+      "sector": "tech",
+      "recommendation": "Koupit",
+      "price": {
+        "current": "$37.66",
+        "fair_value": "$61.25",
+        "discount": "+62.6% upside",
+        "signal": "Kontrariánský vstup",
+        "signal_reason": "Akcie je u ročního minima a těží z tlaku na výrobu čipů mimo Tchaj-wan.",
+        "buy_zone": {
+          "low": "$35.5",
+          "high": "$38"
+        }
+      },
+      "moat": {
+        "score": "6",
+        "verdict": "Domácí foundry",
+        "summary": "Zavedený smluvní výrobce zralejších čipů s kapacitami mimo Tchaj-wan."
       },
       "intrinsic": {
         "annual_return": "+15%",
         "verdict": "orientační odhad",
-        "summary": "Dlouhodobá poptávka je silná, krátkodobě rozhodne dopad omezení v Číně.",
+        "summary": "Potřebuje oživení vytížení továren a marží.",
         "risk": "4"
       },
       "metrics": {
-        "Aktuální cena": "$1344.54",
-        "Fair value (cíl analytiků)": "$1970.97",
-        "P/E": "35.9",
-        "Beta": "1.37",
-        "52t max/min": "$1999.96 / $1057.44"
+        "Aktuální cena": "$37.66",
+        "Fair value (cíl analytiků)": "$61.25",
+        "P/E": "106",
+        "Beta": "1.85",
+        "52t max/min": "$92.55 / $34.05"
       },
       "indicators": {
         "P/E": {
-          "value": "35.9",
-          "note": "Drahé"
+          "value": "106 (forward cca 15–16)",
+          "note": "Drahé zpětně, férové výhledově"
         },
         "Beta": {
-          "value": "1.37",
+          "value": "1.85",
           "note": "Volatilní"
         },
         "Div. yield": {
-          "value": "0.59%",
+          "value": "1.28%",
           "note": "Dividenda"
         },
         "Net Margin": {
-          "value": "34.1%",
-          "note": "Vysoká"
+          "value": "2.76%",
+          "note": "Nízká"
         }
       },
-      "analysis": "ASML vyrábí stroje nezbytné pro nejpokročilejší čipy. Zákon by omezil prodej i servis v Číně; horní odhad UBS je $4,8 mld. ročních tržeb v ohrožení. Cíl beru nižší ze StockAnalysis ($1 971), Finviz uvádí $2 319.",
+      "analysis": "GlobalFoundries vyrábí čipy na zakázku. Trumpovy výroky o Tchaj-wanu a čipový spor zvyšují hodnotu kapacit mimo ostrov. Akcie ale za čtvrtletí ztratila 23 %, takže momentum je zatím slabé; cíle: Finviz 61,25 USD, StockAnalysis 62,73 USD.",
       "trade": {
         "action": "Koupit",
-        "horizon": "3–8 týdnů",
-        "entry": "$1280–1360, až po rozhodnutí o zákonu a stabilizaci ceny",
-        "stop_loss": "$1230",
-        "target": "$1500",
-        "position_size": "max 2 % satelitu",
+        "horizon": "2–6 týdnů",
+        "entry": "$35.5–38",
+        "stop_loss": "$33.8",
+        "target": "$44",
+        "position_size": "max 2,5 % satelitu",
         "risk_level": "4",
-        "catalyst": "Rozhodnutí o čipovém zákonu do 1. 1. a výsledky 27. 1. 2027.",
-        "action_note": "Dnes nic; po rozhodnutí počkejte, až se cena udrží alespoň jeden den bez nového minima."
+        "catalyst": "Teze Tchaj-wan a čipový zákon: přesun výroby blíž domů.",
+        "action_note": "Vstup jen pokud se udrží nad minimem 34,05 USD; výsledky jsou 10. února."
       },
       "pros": [
-        "Technologický monopol",
-        "Konsensus Strong Buy",
-        "Špatné zprávy jsou zčásti v ceně (−23 % za čtvrtletí)"
+        "Velký upside ke konsensu",
+        "Nízké forward P/E",
+        "Geografická diverzifikace proti riziku Tchaj-wanu"
       ],
       "cons": [
-        "Přímý zásah exportním zákonem",
-        "Pravděpodobné revize cílů dolů"
+        "Klesající trend",
+        "Čínská odveta a výprodej čipů ho mohou stáhnout také"
+      ]
+    },
+    {
+      "name": "Valero Energy",
+      "ticker": "VLO",
+      "region": "usa",
+      "sector": "energy",
+      "recommendation": "Držet",
+      "price": {
+        "current": "$365.52",
+        "fair_value": "$396.99",
+        "discount": "+8.6% upside",
+        "signal": "Rafinérie v napjatém trhu",
+        "signal_reason": "Blokáda a omezení v Hormuzu podporují sektor, ale po růstu o 125 % za rok je prostor menší.",
+        "buy_zone": {
+          "low": "$345",
+          "high": "$358"
+        }
+      },
+      "moat": {
+        "score": "6",
+        "verdict": "Nákladová výhoda",
+        "summary": "Velké a komplexní rafinérie s flexibilitou v surovině."
+      },
+      "intrinsic": {
+        "annual_return": "+9%",
+        "verdict": "orientační odhad",
+        "summary": "Zisky jsou cyklické a současné marže nemusí vydržet.",
+        "risk": "3"
+      },
+      "metrics": {
+        "Aktuální cena": "$365.52",
+        "Fair value (cíl analytiků)": "$396.99",
+        "P/E": "8.4",
+        "Beta": "0.61",
+        "52t max/min": "$461.52 / $160.97"
+      },
+      "indicators": {
+        "P/E": {
+          "value": "8.4",
+          "note": "Levné, ale na cyklicky vysokých ziscích"
+        },
+        "Beta": {
+          "value": "0.61",
+          "note": "Spíše defenzivní"
+        },
+        "Div. yield": {
+          "value": "1.31%",
+          "note": "Dividenda"
+        },
+        "Net Margin": {
+          "value": "8.8%",
+          "note": "Na rafinérii solidní"
+        }
+      },
+      "analysis": "Valero je jeden z největších amerických rafinérů. Patří do íránské teze jako zajištění proti selhání rozhovorů. Cíle: StockAnalysis 396,99 USD, Finviz 404,94 USD; beru nižší, proto jen Držet.",
+      "trade": {
+        "action": "Držet",
+        "horizon": "1–4 týdny",
+        "entry": "$345–358",
+        "stop_loss": "$332",
+        "target": "$395",
+        "position_size": "max 3 % satelitu",
+        "risk_level": "3",
+        "catalyst": "Íránská blokáda a rozhovory; výsledky 28. ledna.",
+        "action_note": "Nenakupuj za aktuální cenu, počkej na pokles do pásma."
+      },
+      "pros": [
+        "Nízké P/E",
+        "Dokončená koupě bývalé rafinérie v Houstonu",
+        "Zajištění proti eskalaci"
+      ],
+      "cons": [
+        "Dohoda s Íránem by mohla marže rychle stlačit",
+        "Akcie už prudce vyrostla"
       ]
     }
   ],
   "themes": [
     {
-      "event": "Trump oznámil podpis zákona o exportu AI čipů (lhůta do 1. 1.); Čína hrozí odvetou a zvažuje omezení vývozu vzácných zemin.",
-      "thesis": "Zákon → méně prodejů a servisu v Číně → tlak na výrobce čipových zařízení; případná odveta → prémie pro nečínské vzácné zeminy. ASML je nákup poklesu až po potvrzení, UUUU spekulace.",
-      "tickers": "ASML, UUUU"
+      "event": "Trump 27. 12. oznámil, že čipový exportní zákon nepodepíše, ale nechá ho platit (od 1. 1.); Čína hrozí odvetou a zvažuje omezení vývozu vzácných zemin.",
+      "thesis": "Zákon a hrozba odvety → riziko pro dodávky magnetů i prodeje čipů do Číny → vydělat mohou západní zpracovatelé vzácných zemin, tratit čipy a výrobci čipového vybavení s expozicí na Čínu.",
+      "tickers": "UUUU, GFS"
     },
     {
-      "event": "USA a Čína prodloužily obchodní příměří o šest měsíců do 10. 7. 2027 a na trhu běží vánoční rally.",
-      "thesis": "Menší celní riziko → vyšší chuť riskovat → levné čínské e-shopy a správci aktiv mohou dohánět. Po sedmi silných dnech ale může být část rally už v ceně.",
-      "tickers": "PDD, KKR"
+      "event": "Fed zvýšil 9. 12. sazby na 4,00–4,25 %, trh čeká s asi 85% pravděpodobností další krok v lednu; 10letý výnos je kolem 5 % a zlato klesá.",
+      "thesis": "Vyšší sazby déle → tlak na zlato, stavitele domů a drahý růst → relativně lépe na tom mohou být levná defenziva a finance s úrokovými a poplatkovými výnosy.",
+      "tickers": "CI, MS"
     },
     {
-      "event": "Írán stupňuje útoky na lodě v Hormuzu, Brent je kolem $90,80; nové americké údery se zatím neplánují.",
-      "thesis": "Riziko dodávek → napjatý trh s palivy → vydělávají rafinerie a tankery, prodělávají aerolinky; deeskalace by efekt obrátila.",
-      "tickers": "MPC"
+      "event": "USA navrhují Íránu přímé rozhovory, blokáda a omezení v Hormuzu ale trvají; Brent je kolem 90 USD.",
+      "thesis": "Bez dohody zůstává nabídka napjatá → těží rafinérie a energetika; dohoda by ceny a marže srazila, proto u zisků utahovat stopy.",
+      "tickers": "VLO"
     },
     {
-      "event": "Fed 9. 12. zvýšil sazby na 4,00–4,25 %, 10letý výnos je kolem 5 % a 30. 12. vyjde zápis ze zasedání.",
-      "thesis": "Dražší peníze → tlak na drahé a zadlužené tituly → výhodu má defenzivní zisková firma; správci aktiv jsou naopak rizikem.",
-      "tickers": "VRTX, KKR"
+      "event": "Trump označil Tchaj-wan za součást Číny, Tchaj-pej to odmítla; tchajwanské akcie 28. 12. klesly.",
+      "thesis": "Vyšší geopolitická prémie za Tchaj-wan → podpora pro domácí výrobu čipů a drony, riziko pro tituly závislé na ostrově.",
+      "tickers": "GFS, KTOS"
     }
   ],
   "follow_up": [
     {
       "ticker": "RHM",
-      "action": "Utni",
-      "note": "Xetra 23. 12. zavřela na €824,30, tedy zhruba $882 a pod stopem $900; údaj $982 je zřejmě zastaralý, ověřte kurz u brokera.",
+      "action": "Drž",
+      "note": "Cena je na vstupu a nad stopem 900 USD, obranná teze trvá.",
       "entry": 982.0,
       "current": 982.0,
       "pl_pct": 0.0,
       "stop": 900.0
     },
     {
-      "ticker": "KMI",
-      "action": "Posuň stop na $32.90",
-      "note": "Do cíle $35 zbývá necelých 3 %, zisk už stojí za ochranu.",
-      "entry": 32.0,
-      "current": 34.06,
-      "pl_pct": 6.4,
-      "stop": 29.8
-    },
-    {
-      "ticker": "FCX",
-      "action": "Posuň stop na $48.60",
-      "note": "Zisk přes 5 % zajistěte na úrovni vstupu.",
-      "entry": 48.55,
-      "current": 51.18,
-      "pl_pct": 5.4,
-      "stop": 44.0
-    },
-    {
-      "ticker": "CCJ",
-      "action": "Posuň stop na $63",
-      "note": "Zisk téměř 10 % si zaslouží ochranu, cíl $74 zůstává.",
-      "entry": 61.55,
-      "current": 67.65,
-      "pl_pct": 9.9,
-      "stop": 55.5
-    },
-    {
-      "ticker": "LRCX",
-      "action": "Drž",
-      "note": "Nepřikupujte: Čína tvoří asi třetinu tržeb, stop $168 dodržte bez posouvání dolů.",
-      "entry": 186.78,
-      "current": 179.05,
-      "pl_pct": -4.1,
-      "stop": 168.0
-    },
-    {
-      "ticker": "AEM",
-      "action": "Drž",
-      "note": "Cena je nad vstupem a stop $156 dává dost prostoru.",
-      "entry": 170.03,
-      "current": 171.45,
-      "pl_pct": 0.8,
-      "stop": 156.0
-    },
-    {
       "ticker": "ETN",
       "action": "Drž",
-      "note": "Pozice je mezi stopem a cílem bez signálu ke změně.",
+      "note": "Mírný zisk a teze elektrifikace datacenter platí, stop 300 USD nech.",
       "entry": 330.0,
       "current": 335.28,
       "pl_pct": 1.6,
@@ -560,8 +508,8 @@
     },
     {
       "ticker": "KGC",
-      "action": "Drž",
-      "note": "Mírná ztráta, stop $16.8 zatím není ohrožen.",
+      "action": "Utni",
+      "note": "Zlato padá kvůli sázkám na další zvýšení sazeb a silnému dolaru, takže teze oslabila.",
       "entry": 19.22,
       "current": 18.76,
       "pl_pct": -2.4,
@@ -570,7 +518,7 @@
     {
       "ticker": "SNOW",
       "action": "Drž",
-      "note": "Cena je těsně nad vstupem, držte stop $262.",
+      "note": "Malý zisk, ale drahý software je citlivý na sazby, takže stop 262 USD dodrž.",
       "entry": 294.2,
       "current": 298.45,
       "pl_pct": 1.4,
@@ -578,8 +526,8 @@
     },
     {
       "ticker": "WPM",
-      "action": "Posuň stop na $131",
-      "note": "Po zisku 3,5 % stáhněte riziko téměř na nulu.",
+      "action": "Vezmi zisk",
+      "note": "Zisk 3,5 % je lepší zamknout před dopadem poklesu zlata.",
       "entry": 132.28,
       "current": 136.91,
       "pl_pct": 3.5,
@@ -588,7 +536,7 @@
     {
       "ticker": "TM",
       "action": "Posuň stop na $213",
-      "note": "Cíl $227 je na dosah.",
+      "note": "Cena je blízko cíle 227 USD.",
       "entry": 212.03,
       "current": 221.43,
       "pl_pct": 4.4,
@@ -597,25 +545,16 @@
     {
       "ticker": "HUM",
       "action": "Drž",
-      "note": "Cena se od vstupu téměř nepohnula, stop $395 platí.",
+      "note": "Defenzivní zdravotnictví, cena je mezi stopem a cílem.",
       "entry": 432.0,
       "current": 435.11,
       "pl_pct": 0.7,
       "stop": 395.0
     },
     {
-      "ticker": "RGTI",
-      "action": "Utni",
-      "note": "Kvantové tituly prudce vybírají zisky, valuace je extrémní a momentum, na kterém tip stál, se zlomilo.",
-      "entry": 12.03,
-      "current": 10.78,
-      "pl_pct": -10.4,
-      "stop": 9.8
-    },
-    {
       "ticker": "AMD",
       "action": "Posuň stop na $450",
-      "note": "Chraňte zisk před titulky kolem čipového zákona.",
+      "note": "Zisk 7,7 % chraň před čipovým sporem s Čínou.",
       "entry": 446.58,
       "current": 481.1,
       "pl_pct": 7.7,
@@ -624,7 +563,7 @@
     {
       "ticker": "LHX",
       "action": "Drž",
-      "note": "Sváteční příměří na Ukrajině není trvalý mír.",
+      "note": "Pozice je nad stopem, ale sleduj tlak na obranný sektor po snížení cílů od Morgan Stanley.",
       "entry": 272.25,
       "current": 274.75,
       "pl_pct": 0.9,
@@ -632,8 +571,8 @@
     },
     {
       "ticker": "MSFT",
-      "action": "Drž",
-      "note": "Trend je mírně kladný a stop $420 dost vzdálený.",
+      "action": "Posuň stop na $446",
+      "note": "Zisk 3,7 % už si zaslouží menší riziko.",
       "entry": 450.0,
       "current": 466.63,
       "pl_pct": 3.7,
@@ -642,7 +581,7 @@
     {
       "ticker": "SAP",
       "action": "Drž",
-      "note": "Cena je u vstupu, teze zatím bez změny.",
+      "note": "Bez výrazného pohybu, stop 188 USD platí.",
       "entry": 204.46,
       "current": 205.03,
       "pl_pct": 0.3,
@@ -651,7 +590,7 @@
     {
       "ticker": "TSLA",
       "action": "Posuň stop na $372",
-      "note": "Zisk téměř 6 % u volatilního titulu zajistěte na vstupu.",
+      "note": "Volatilní titul se ziskem 5,8 % zajisti na vstupu.",
       "entry": 371.79,
       "current": 393.52,
       "pl_pct": 5.8,
@@ -660,7 +599,7 @@
     {
       "ticker": "INTC",
       "action": "Drž",
-      "note": "Zpráva o zájmu čínských firem o čipy je pozitivní, ale bez objednávek a ohrožená exportními pravidly.",
+      "note": "Domácí výroba čipů je v současném sporu plus, stop 50 USD nech.",
       "entry": 55.64,
       "current": 57.07,
       "pl_pct": 2.6,
@@ -669,7 +608,7 @@
     {
       "ticker": "T",
       "action": "Vezmi zisk",
-      "note": "Cena $24.44 je prakticky na cíli $24.5.",
+      "note": "Cena je prakticky na cíli 24,5 USD.",
       "entry": 22.28,
       "current": 24.44,
       "pl_pct": 9.7,
@@ -678,7 +617,7 @@
     {
       "ticker": "TOL",
       "action": "Utni",
-      "note": "Slabé výsledky, pokles zakázek o 15 % a vysoké výnosy oslabují tezi.",
+      "note": "Výnosy kolem 5 % a další možné zvýšení sazeb jdou proti stavitelům domů.",
       "entry": 137.74,
       "current": 131.23,
       "pl_pct": -4.7,
@@ -687,7 +626,7 @@
     {
       "ticker": "PLTR",
       "action": "Vezmi zisk",
-      "note": "Cena je těsně pod cílem $210 po zisku přes 10 %.",
+      "note": "Zisk 10,5 % a cíl 210 USD je téměř dosažen.",
       "entry": 188.41,
       "current": 208.16,
       "pl_pct": 10.5,
@@ -696,7 +635,7 @@
     {
       "ticker": "VRT",
       "action": "Drž",
-      "note": "Cena je u vstupu, stop $165 platí.",
+      "note": "Cena stojí na vstupu; hlídej stop 165 USD, pokud se vyostří obavy o financování AI.",
       "entry": 185.03,
       "current": 185.55,
       "pl_pct": 0.3,
@@ -705,7 +644,7 @@
     {
       "ticker": "NEE",
       "action": "Drž",
-      "note": "Mírný zisk, vysoké výnosy ale hlídejte.",
+      "note": "Poptávka po elektřině trvá, ale sazby omezují růst, stop 77,5 USD dodrž.",
       "entry": 82.43,
       "current": 83.95,
       "pl_pct": 1.8,
@@ -714,7 +653,7 @@
     {
       "ticker": "JNJ",
       "action": "Drž",
-      "note": "Defenzivní pozice bez signálu ke změně.",
+      "note": "Defenziva se v opatrném trhu hodí.",
       "entry": 257.19,
       "current": 257.76,
       "pl_pct": 0.2,
@@ -723,7 +662,7 @@
     {
       "ticker": "LLY",
       "action": "Drž",
-      "note": "Mírná ztráta je daleko od stopu $1270.",
+      "note": "Malá ztráta a teze trvá, stop 1270 USD.",
       "entry": 1369.98,
       "current": 1349.81,
       "pl_pct": -1.5,
@@ -732,7 +671,7 @@
     {
       "ticker": "UAL",
       "action": "Drž",
-      "note": "Drahá ropa škodí, proto bez přikupování a se stopem $102.",
+      "note": "Drahá ropa škodí, ale stop 102 USD zatím nepadl; nepřikupuj.",
       "entry": 113.0,
       "current": 108.29,
       "pl_pct": -4.2,
@@ -741,7 +680,7 @@
     {
       "ticker": "CCL",
       "action": "Drž",
-      "note": "Cena je u vstupu, hlídejte ropu a stop $27.4.",
+      "note": "Cena je nad vstupem, stop 27,4 USD hlídá riziko paliva a sazeb.",
       "entry": 30.27,
       "current": 30.51,
       "pl_pct": 0.8,
@@ -750,7 +689,7 @@
     {
       "ticker": "AVGO",
       "action": "Vezmi zisk",
-      "note": "Cíl $400 je prakticky splněn a čipový zákon přidává riziko.",
+      "note": "Zisk 13,6 % a cena je těsně pod cílem 400 USD.",
       "entry": 350.8,
       "current": 398.38,
       "pl_pct": 13.6,
@@ -759,7 +698,7 @@
     {
       "ticker": "FDX",
       "action": "Posuň stop na $298",
-      "note": "Zisk 4,6 % zajistěte na vstupní ceně.",
+      "note": "Zisk 4,6 % zajisti na vstupní ceně.",
       "entry": 297.66,
       "current": 311.5,
       "pl_pct": 4.6,
@@ -768,7 +707,7 @@
     {
       "ticker": "CAT",
       "action": "Vezmi zisk",
-      "note": "Po zisku 11 % je cena 2 % pod cílem.",
+      "note": "Zisk 11 % a k cíli 600 USD zbývají necelá 2 %.",
       "entry": 530.0,
       "current": 588.78,
       "pl_pct": 11.1,
@@ -776,8 +715,8 @@
     },
     {
       "ticker": "BKR",
-      "action": "Vezmi zisk",
-      "note": "Do cíle $50 zbývá jen kousek po zisku přes 8 %.",
+      "action": "Posuň stop na $46.8",
+      "note": "Blízko cíle 50 USD, íránské rozhovory mohou ropu srazit.",
       "entry": 45.08,
       "current": 48.82,
       "pl_pct": 8.3,
@@ -786,7 +725,7 @@
     {
       "ticker": "BMY",
       "action": "Drž",
-      "note": "Pozice postupuje k cíli, stop $51.5 platí.",
+      "note": "Defenzivní farmacie s mírným ziskem.",
       "entry": 55.09,
       "current": 56.53,
       "pl_pct": 2.6,
@@ -795,7 +734,7 @@
     {
       "ticker": "BA",
       "action": "Posuň stop na $153",
-      "note": "Zisk téměř 7 % už nenechte zmizet.",
+      "note": "Zisk 6,8 % chraň nad vstupem.",
       "entry": 151.92,
       "current": 162.22,
       "pl_pct": 6.8,
@@ -803,8 +742,8 @@
     },
     {
       "ticker": "CVX",
-      "action": "Posuň stop na $198",
-      "note": "Deeskalace s Íránem může zisk rychle smazat.",
+      "action": "Posuň stop na $200",
+      "note": "Zisk 6,5 % zajisti pro případ dohody s Íránem.",
       "entry": 196.88,
       "current": 209.73,
       "pl_pct": 6.5,
@@ -812,8 +751,8 @@
     },
     {
       "ticker": "SCHW",
-      "action": "Posuň stop na $91.50",
-      "note": "Zajistěte pozici na úrovni vstupu.",
+      "action": "Posuň stop na $91",
+      "note": "Zisk 4,9 % posuň na nulové riziko.",
       "entry": 91.04,
       "current": 95.54,
       "pl_pct": 4.9,
@@ -822,7 +761,7 @@
     {
       "ticker": "ABBV",
       "action": "Drž",
-      "note": "Mírný zisk a teze defenzivního růstu trvá.",
+      "note": "Defenzivní teze platí.",
       "entry": 286.58,
       "current": 292.62,
       "pl_pct": 2.1,
@@ -831,7 +770,7 @@
     {
       "ticker": "WMT",
       "action": "Drž",
-      "note": "Defenzivní titul, stop $114 je dost daleko.",
+      "note": "Defenzivní spotřeba s mírným ziskem.",
       "entry": 122.6,
       "current": 124.71,
       "pl_pct": 1.7,
@@ -839,8 +778,8 @@
     },
     {
       "ticker": "XOM",
-      "action": "Posuň stop na $151",
-      "note": "Zisk z ropné prémie chraňte.",
+      "action": "Posuň stop na $152",
+      "note": "Zisk 6,8 % chraň před poklesem ropy.",
       "entry": 150.0,
       "current": 160.16,
       "pl_pct": 6.8,
@@ -848,8 +787,8 @@
     },
     {
       "ticker": "JPM",
-      "action": "Drž",
-      "note": "Pozice je v mírném zisku bez signálu ke změně.",
+      "action": "Posuň stop na $299",
+      "note": "Vyšší sazby pomáhají, ale zisk už stojí za ochranu.",
       "entry": 302.0,
       "current": 311.5,
       "pl_pct": 3.1,
@@ -858,7 +797,7 @@
     {
       "ticker": "RTX",
       "action": "Posuň stop na $202",
-      "note": "Cena je asi 3 % pod cílem.",
+      "note": "Blízko cíle a sektor byl v prosinci slabší.",
       "entry": 199.65,
       "current": 211.38,
       "pl_pct": 5.9,
@@ -867,7 +806,7 @@
     {
       "ticker": "COST",
       "action": "Vezmi zisk",
-      "note": "Do cíle $1070 zbývá necelých 2 %.",
+      "note": "K cíli 1070 USD zbývá necelých 2 %.",
       "entry": 1011.81,
       "current": 1051.81,
       "pl_pct": 4.0,
@@ -875,8 +814,8 @@
     },
     {
       "ticker": "TSM",
-      "action": "Posuň stop na $330",
-      "note": "Zisk téměř 10 % ochraňte před čipovou volatilitou.",
+      "action": "Vezmi zisk",
+      "note": "Zisk 9,8 % je dobré realizovat při vyhrocené rétorice kolem Tchaj-wanu.",
       "entry": 317.0,
       "current": 348.11,
       "pl_pct": 9.8,
@@ -885,7 +824,7 @@
     {
       "ticker": "LMT",
       "action": "Vezmi zisk",
-      "note": "Cíl $630 je prakticky dosažen.",
+      "note": "Cena je těsně pod cílem 630 USD.",
       "entry": 588.0,
       "current": 624.79,
       "pl_pct": 6.3,
@@ -893,8 +832,8 @@
     },
     {
       "ticker": "NEM",
-      "action": "Posuň stop na $104",
-      "note": "Zisk 4,5 % zajistěte na vstupu.",
+      "action": "Vezmi zisk",
+      "note": "Zisk 4,5 % zamkni, zlato je pod tlakem sazeb.",
       "entry": 104.0,
       "current": 108.69,
       "pl_pct": 4.5,
@@ -903,7 +842,7 @@
     {
       "ticker": "MU",
       "action": "Drž",
-      "note": "Ztráta 5 % je stále nad stopem $690, nepřikupujte.",
+      "note": "Stop 690 USD ještě dává prostor, ale nepřikupuj do slabosti asijských čipů.",
       "entry": 801.79,
       "current": 760.19,
       "pl_pct": -5.2,
@@ -912,7 +851,7 @@
     {
       "ticker": "AMAT",
       "action": "Drž",
-      "note": "Zákon je přímé riziko, proto striktně stop $276 a žádné přikupování.",
+      "note": "Nad stopem 276 USD, ale čipový zákon a možná odveta jsou přímé riziko.",
       "entry": 304.9,
       "current": 297.52,
       "pl_pct": -2.4,
@@ -921,7 +860,7 @@
     {
       "ticker": "COP",
       "action": "Vezmi zisk",
-      "note": "Po zisku přes 10 % je cena pod cílem jen o 1 %.",
+      "note": "Zisk 10,3 % a cíl 138 USD je téměř dosažen.",
       "entry": 123.54,
       "current": 136.24,
       "pl_pct": 10.3,
@@ -929,8 +868,8 @@
     },
     {
       "ticker": "NOC",
-      "action": "Vezmi zisk",
-      "note": "Cíl $595 je na dosah po zisku 7 %.",
+      "action": "Posuň stop na $562",
+      "note": "Blízko cíle 595 USD, chraň zisk 7 %.",
       "entry": 544.36,
       "current": 582.24,
       "pl_pct": 7.0,
@@ -939,7 +878,7 @@
     {
       "ticker": "ACN",
       "action": "Drž",
-      "note": "Mírný zisk a prosincová zvýšení doporučení tezi podporují.",
+      "note": "Mírný zisk, stop 200 USD platí.",
       "entry": 220.9,
       "current": 225.76,
       "pl_pct": 2.2,
@@ -948,7 +887,7 @@
     {
       "ticker": "STM",
       "action": "Drž",
-      "note": "Malá ztráta, stop $41 platí.",
+      "note": "Malá ztráta nad stopem 41 USD.",
       "entry": 45.64,
       "current": 44.83,
       "pl_pct": -1.8,
@@ -956,8 +895,8 @@
     },
     {
       "ticker": "OXY",
-      "action": "Posuň stop na $49.50",
-      "note": "Zajistěte zisk závislý na ceně ropy.",
+      "action": "Posuň stop na $49.5",
+      "note": "Zisk 6,9 % zajisti nad vstupem.",
       "entry": 49.14,
       "current": 52.54,
       "pl_pct": 6.9,
@@ -966,7 +905,7 @@
     {
       "ticker": "JBL",
       "action": "Drž",
-      "note": "Mírná ztráta, stop $279 není prolomen.",
+      "note": "Nad stopem 279 USD, AI infrastruktura zatím drží.",
       "entry": 308.0,
       "current": 300.94,
       "pl_pct": -2.3,
@@ -975,7 +914,7 @@
     {
       "ticker": "GS",
       "action": "Drž",
-      "note": "Cena je u vstupu.",
+      "note": "Cena je u vstupu, stop 765 USD.",
       "entry": 814.51,
       "current": 819.19,
       "pl_pct": 0.6,
@@ -984,7 +923,7 @@
     {
       "ticker": "ORCL",
       "action": "Drž",
-      "note": "Beze změny od vstupu, stop $104 platí.",
+      "note": "Na vstupu, ale stop 104 USD ber vážně kvůli obavám o financování AI.",
       "entry": 120.01,
       "current": 120.04,
       "pl_pct": 0.0,
@@ -993,7 +932,7 @@
     {
       "ticker": "GE",
       "action": "Vezmi zisk",
-      "note": "Cena $360 je téměř na cíli $365.",
+      "note": "Zisk 8,5 % a cena je blízko cíle 365 USD.",
       "entry": 331.85,
       "current": 360.12,
       "pl_pct": 8.5,
@@ -1001,8 +940,8 @@
     },
     {
       "ticker": "DHT",
-      "action": "Posuň stop na $22.40",
-      "note": "Útoky v Hormuzu tankery podporují, ale zisk chraňte.",
+      "action": "Posuň stop na $22.4",
+      "note": "Zisk 6,8 % zajisti, tankery reagují na zprávy z Hormuzu prudce.",
       "entry": 22.34,
       "current": 23.87,
       "pl_pct": 6.8,
@@ -1011,7 +950,7 @@
     {
       "ticker": "LNG",
       "action": "Drž",
-      "note": "Mírný zisk a energetická teze trvá.",
+      "note": "Energetická bezpečnost zůstává tématem, stop 285 USD.",
       "entry": 306.63,
       "current": 314.6,
       "pl_pct": 2.6,
@@ -1020,7 +959,7 @@
     {
       "ticker": "BAC",
       "action": "Drž",
-      "note": "Pozice je mezi stopem a cílem.",
+      "note": "Vyšší sazby tezi podporují.",
       "entry": 46.56,
       "current": 47.45,
       "pl_pct": 1.9,
@@ -1029,7 +968,7 @@
     {
       "ticker": "EQT",
       "action": "Drž",
-      "note": "Mírný zisk, stop $44 ponechte.",
+      "note": "Mírný zisk, stop 44 USD platí.",
       "entry": 46.93,
       "current": 48.75,
       "pl_pct": 3.9,
@@ -1038,7 +977,7 @@
     {
       "ticker": "GOOGL",
       "action": "Drž",
-      "note": "Cena je u vstupu.",
+      "note": "Prakticky na vstupu a bez signálu ke změně.",
       "entry": 294.21,
       "current": 292.91,
       "pl_pct": -0.4,
@@ -1047,7 +986,7 @@
     {
       "ticker": "NVDA",
       "action": "Drž",
-      "note": "Zákon a vyšetřování jsou vážná rizika, takže bez přikupování a se stopem $126.",
+      "note": "Zákaz prodeje Blackwellu do Číny je riziko, stop 126 USD dodrž a nepřikupuj.",
       "entry": 145.3,
       "current": 141.83,
       "pl_pct": -2.4,
@@ -1055,8 +994,8 @@
     },
     {
       "ticker": "SLB",
-      "action": "Posuň stop na $44",
-      "note": "Po zisku přes 8 % zajistěte pozici nad vstupem.",
+      "action": "Posuň stop na $44.5",
+      "note": "Zisk 8,3 % a blízkost cíle 49 USD chtějí ochranu.",
       "entry": 43.41,
       "current": 47.03,
       "pl_pct": 8.3,
@@ -1065,7 +1004,7 @@
     {
       "ticker": "KLAC",
       "action": "Utni",
-      "note": "Cena je necelá 2 % nad stopem a čipový zákon tezi přímo narušuje.",
+      "note": "Cena je necelá 2 % nad stopem a čínské riziko pro výrobní zařízení roste.",
       "entry": 150.63,
       "current": 138.6,
       "pl_pct": -8.0,
@@ -1074,7 +1013,7 @@
     {
       "ticker": "VST",
       "action": "Drž",
-      "note": "Cena je u vstupu, stop $137 platí.",
+      "note": "Na vstupu, teze poptávky po elektřině trvá.",
       "entry": 148.9,
       "current": 148.74,
       "pl_pct": -0.1,
@@ -1083,7 +1022,7 @@
     {
       "ticker": "WFC",
       "action": "Drž",
-      "note": "Mírný zisk bez signálu ke změně.",
+      "note": "Sazby nahrávají bankám, stop 73,5 USD.",
       "entry": 78.25,
       "current": 79.84,
       "pl_pct": 2.0,
@@ -1092,7 +1031,7 @@
     {
       "ticker": "AMZN",
       "action": "Drž",
-      "note": "Pozice je v mírném zisku.",
+      "note": "Mírný zisk a teze se nezměnila.",
       "entry": 269.62,
       "current": 274.21,
       "pl_pct": 1.7,
@@ -1101,7 +1040,7 @@
     {
       "ticker": "GILD",
       "action": "Posuň stop na $156",
-      "note": "Zisk téměř 5 % zajistěte.",
+      "note": "Zisk 4,9 % zajisti na vstupu.",
       "entry": 155.66,
       "current": 163.33,
       "pl_pct": 4.9,
@@ -1110,7 +1049,7 @@
     {
       "ticker": "GM",
       "action": "Drž",
-      "note": "Cena je u vstupu.",
+      "note": "Na vstupu, sazby jsou riziko, stop 84 USD.",
       "entry": 91.43,
       "current": 91.67,
       "pl_pct": 0.3,
@@ -1119,7 +1058,7 @@
     {
       "ticker": "STNG",
       "action": "Drž",
-      "note": "Tankerová teze trvá, stop $74.",
+      "note": "Tankerová teze trvá, dokud trvá narušení v Hormuzu.",
       "entry": 80.61,
       "current": 81.29,
       "pl_pct": 0.8,
@@ -1128,7 +1067,7 @@
     {
       "ticker": "MP",
       "action": "Drž",
-      "note": "Rozhodnutí o zákonu a čínská reakce jsou blízký katalyzátor, se stopem $34.5.",
+      "note": "Hlavní příjemce možných čínských omezení, stop 34,5 USD.",
       "entry": 40.76,
       "current": 41.56,
       "pl_pct": 2.0,
@@ -1137,7 +1076,7 @@
     {
       "ticker": "PM",
       "action": "Drž",
-      "note": "Defenzivní pozice v mírném zisku.",
+      "note": "Defenzivní titul s mírným ziskem.",
       "entry": 181.82,
       "current": 184.37,
       "pl_pct": 1.4,
@@ -1146,7 +1085,7 @@
     {
       "ticker": "NOW",
       "action": "Drž",
-      "note": "Mírný zisk, stop $73.5 platí.",
+      "note": "Mírný zisk, stop 73,5 USD hlídá citlivost na sazby.",
       "entry": 78.4,
       "current": 80.26,
       "pl_pct": 2.4,
@@ -1155,7 +1094,7 @@
     {
       "ticker": "AZN",
       "action": "Drž",
-      "note": "Pozice je v mírném zisku.",
+      "note": "Defenzivní farmacie, teze platí.",
       "entry": 175.61,
       "current": 178.47,
       "pl_pct": 1.6,
@@ -1164,7 +1103,7 @@
     {
       "ticker": "TJX",
       "action": "Drž",
-      "note": "Trend je mírně kladný.",
+      "note": "Diskontní maloobchod se hodí do prostředí vyšších sazeb.",
       "entry": 137.51,
       "current": 139.58,
       "pl_pct": 1.5,
@@ -1173,7 +1112,7 @@
     {
       "ticker": "CDNS",
       "action": "Drž",
-      "note": "Cena je u vstupu, sledujte dopad exportních pravidel.",
+      "note": "Nad stopem 258 USD, ale sleduj dopad exportních omezení.",
       "entry": 277.71,
       "current": 279.62,
       "pl_pct": 0.7,
@@ -1182,7 +1121,7 @@
     {
       "ticker": "USAR",
       "action": "Drž",
-      "note": "Spekulativní pozice se stopem $4.95, riziko sčítejte s MP a UUUU.",
+      "note": "Spekulace na vzácné zeminy trvá, stop 4,95 USD je nutný.",
       "entry": 6.21,
       "current": 6.09,
       "pl_pct": -1.9,
@@ -1191,7 +1130,7 @@
     {
       "ticker": "C",
       "action": "Drž",
-      "note": "Mírný zisk, teze bez změny.",
+      "note": "Bankovní teze platí.",
       "entry": 110.18,
       "current": 112.22,
       "pl_pct": 1.9,
@@ -1200,7 +1139,7 @@
     {
       "ticker": "UNH",
       "action": "Drž",
-      "note": "Cena je u vstupu.",
+      "note": "Defenziva u vstupní ceny.",
       "entry": 348.18,
       "current": 350.35,
       "pl_pct": 0.6,
@@ -1209,7 +1148,7 @@
     {
       "ticker": "SHEL",
       "action": "Drž",
-      "note": "Energetická teze trvá.",
+      "note": "Ropa kolem 90 USD tezi podporuje, stop 91 USD.",
       "entry": 97.38,
       "current": 98.05,
       "pl_pct": 0.7,
@@ -1218,7 +1157,7 @@
     {
       "ticker": "DELL",
       "action": "Drž",
-      "note": "Zisk 2,5 %, stop $322 ponechte.",
+      "note": "Mírný zisk, stop 322 USD dává prostor volatilitě.",
       "entry": 360.77,
       "current": 369.71,
       "pl_pct": 2.5,
@@ -1227,7 +1166,7 @@
     {
       "ticker": "MRK",
       "action": "Drž",
-      "note": "Defenzivní pozice u vstupu.",
+      "note": "Defenzivní teze beze změny.",
       "entry": 137.88,
       "current": 138.86,
       "pl_pct": 0.7,
@@ -1236,7 +1175,7 @@
     {
       "ticker": "MET",
       "action": "Drž",
-      "note": "Cena je mezi stopem a cílem.",
+      "note": "Pojišťovnám vyšší výnosy pomáhají.",
       "entry": 91.29,
       "current": 92.18,
       "pl_pct": 1.0,
@@ -1245,7 +1184,7 @@
     {
       "ticker": "DE",
       "action": "Drž",
-      "note": "Beze změny od vstupu.",
+      "note": "U vstupu; čínská odveta vůči zemědělství je riziko, stop 598 USD.",
       "entry": 638.08,
       "current": 641.24,
       "pl_pct": 0.5,
@@ -1254,7 +1193,7 @@
     {
       "ticker": "BABA",
       "action": "Drž",
-      "note": "Příměří pomáhá, odveta za čipový zákon je riziko.",
+      "note": "Stop 79,5 USD drž přísně kvůli sporu USA–Čína.",
       "entry": 85.12,
       "current": 85.29,
       "pl_pct": 0.2,
@@ -1263,7 +1202,7 @@
     {
       "ticker": "GNRC",
       "action": "Drž",
-      "note": "Cena je u vstupu, stop $218.",
+      "note": "Cena je na vstupu, stop 218 USD.",
       "entry": 239.38,
       "current": 239.55,
       "pl_pct": 0.1,
@@ -1272,7 +1211,7 @@
     {
       "ticker": "IBKR",
       "action": "Drž",
-      "note": "Cena je u vstupu.",
+      "note": "Vyšší sazby podporují úrokové výnosy.",
       "entry": 82.4,
       "current": 82.87,
       "pl_pct": 0.6,
@@ -1281,7 +1220,7 @@
     {
       "ticker": "SKHY",
       "action": "Drž",
-      "note": "Malá ztráta, stop $112 platí.",
+      "note": "Nad stopem 112 USD, ale asijské technologie jsou dnes pod tlakem.",
       "entry": 126.43,
       "current": 124.43,
       "pl_pct": -1.6,
@@ -1290,7 +1229,7 @@
     {
       "ticker": "COIN",
       "action": "Drž",
-      "note": "Volatilní pozice, striktně stop $88.",
+      "note": "Bitcoin klesá, takže stop 88 USD je závazný a nepřikupuj.",
       "entry": 101.55,
       "current": 101.72,
       "pl_pct": 0.2,
@@ -1299,7 +1238,7 @@
     {
       "ticker": "META",
       "action": "Drž",
-      "note": "Čerstvý tip beze změny ceny.",
+      "note": "Na vstupu, stop 688 USD.",
       "entry": 736.89,
       "current": 736.89,
       "pl_pct": 0.0,
@@ -1308,7 +1247,7 @@
     {
       "ticker": "GEV",
       "action": "Drž",
-      "note": "Čerstvý tip beze změny ceny.",
+      "note": "Teze energetické infrastruktury trvá, stop 735 USD.",
       "entry": 813.74,
       "current": 813.74,
       "pl_pct": 0.0,
@@ -1317,7 +1256,7 @@
     {
       "ticker": "ICE",
       "action": "Drž",
-      "note": "Čerstvý tip beze změny ceny.",
+      "note": "Burzy těží z volatility sazeb a komodit.",
       "entry": 181.88,
       "current": 181.88,
       "pl_pct": 0.0,
@@ -1326,12 +1265,57 @@
     {
       "ticker": "HOOD",
       "action": "Drž",
-      "note": "Čerstvý tip; u volatilního titulu dodržte stop $67.",
+      "note": "Vysoce volatilní a citlivý na krypto, stop 67 USD dodrž.",
       "entry": 76.64,
       "current": 76.64,
       "pl_pct": 0.0,
       "stop": 67.0
+    },
+    {
+      "ticker": "MPC",
+      "action": "Drž",
+      "note": "Rafinérská teze platí; kvůli souběhu s VLO hlídej celkovou váhu.",
+      "entry": 366.14,
+      "current": 366.14,
+      "pl_pct": 0.0,
+      "stop": 342.0
+    },
+    {
+      "ticker": "VRTX",
+      "action": "Drž",
+      "note": "Defenzivní biotechnologie na vstupu.",
+      "entry": 525.41,
+      "current": 525.41,
+      "pl_pct": 0.0,
+      "stop": 495.0
+    },
+    {
+      "ticker": "PDD",
+      "action": "Drž",
+      "note": "Čínské riziko roste, stop 83,5 USD bez výjimek.",
+      "entry": 90.13,
+      "current": 90.13,
+      "pl_pct": 0.0,
+      "stop": 83.5
+    },
+    {
+      "ticker": "KKR",
+      "action": "Drž",
+      "note": "Na vstupu, ale vyšší sazby jsou riziko, stop 86,5 USD.",
+      "entry": 94.18,
+      "current": 94.18,
+      "pl_pct": 0.0,
+      "stop": 86.5
+    },
+    {
+      "ticker": "ASML",
+      "action": "Drž",
+      "note": "Stop 1230 USD dává prostor, čipový spor s Čínou ale sleduj.",
+      "entry": 1344.54,
+      "current": 1344.54,
+      "pl_pct": 0.0,
+      "stop": 1230.0
     }
   ],
-  "generated_at": "2026-12-25"
+  "generated_at": "2026-12-28"
 }
